@@ -26,7 +26,7 @@ nav .links{display:flex;gap:26px;font-size:15px;color:var(--mut)}
 nav .links a:hover{color:var(--ink)}
 @media(max-width:760px){nav .links{display:none}}
 </style>
-<nav id="nav"><div class="wrap"><a class="me" href="#top">장한빈</a><div class="links"><a href="#projects">Projects</a><a href="#just-make-it">Just-Make-It</a><a href="#bidfit">입찰메이트</a><a href="#cleanbot">AI 클린봇</a><a href="#contact">Contact</a></div></div></nav>
+<nav id="nav"><div class="wrap"><a class="me" href="#top">장한빈</a><div class="links"><a href="#projects">Projects</a><a href="#bidfit">입찰메이트</a><a href="#cleanbot">AI 클린봇</a><a href="#just-make-it">Just-Make-It</a><a href="#contact">Contact</a></div></div></nav>
 
 <style>
 .hero{position:relative;overflow:hidden;min-height:calc(100vh - 64px);display:flex;flex-direction:column;justify-content:center;padding:80px 0 60px}
@@ -183,7 +183,7 @@ nav .links a:hover{color:var(--ink)}
 <section class="idx" id="projects"><div class="wrap">
   <div class="eb rv">Projects</div>
   <h2 class="rv" style="--d:100ms">주요 프로젝트 3개</h2>
-  <a class="prow rv" href="#just-make-it" style="--d:0ms"><span class="no">01</span><span class="pn">Just-Make-It</span><span class="pt">사장님이 문구 몇 줄만 쓰면, AI가 가게 광고 이미지를 만들어 주는 서비스</span><span class="pk">$3/일 <small>하루 OpenAI 비용 상한</small></span><span class="go"><svg aria-hidden="true"
+  <a class="prow rv" href="#bidfit" style="--d:0ms"><span class="no">01</span><span class="pn">입찰메이트</span><span class="pt">공공입찰 제안요청서 100여 건 속에서, 컨설턴트가 찾는 답을 근거와 함께 찾아 주는 AI</span><span class="pk">0.964 <small>최종 recall@5 (정답셋 111건)</small></span><span class="go"><svg aria-hidden="true"
  
   xmlns="http://www.w3.org/2000/svg"
   width="26"
@@ -197,7 +197,7 @@ nav .links a:hover{color:var(--ink)}
 >
   <path d="M7 7h10v10" />
   <path d="M7 17 17 7" />
-</svg></span></a><a class="prow rv" href="#bidfit" style="--d:80ms"><span class="no">02</span><span class="pn">입찰메이트</span><span class="pt">공공입찰 제안요청서 100여 건 속에서, 컨설턴트가 찾는 답을 근거와 함께 찾아 주는 AI</span><span class="pk">0.964 <small>최종 recall@5 (정답셋 111건)</small></span><span class="go"><svg aria-hidden="true"
+</svg></span></a><a class="prow rv" href="#cleanbot" style="--d:80ms"><span class="no">02</span><span class="pn">AI 클린봇</span><span class="pt">같은 댓글도 사람마다 다르게 불쾌하다는 점을 반영한, 개인 맞춤 악성 댓글 필터</span><span class="pk">6.3% <small>정상 댓글 오차단 (1.0은 100%)</small></span><span class="go"><svg aria-hidden="true"
  
   xmlns="http://www.w3.org/2000/svg"
   width="26"
@@ -211,7 +211,7 @@ nav .links a:hover{color:var(--ink)}
 >
   <path d="M7 7h10v10" />
   <path d="M7 17 17 7" />
-</svg></span></a><a class="prow rv" href="#cleanbot" style="--d:160ms"><span class="no">03</span><span class="pn">AI 클린봇</span><span class="pt">같은 댓글도 사람마다 다르게 불쾌하다는 점을 반영한, 개인 맞춤 악성 댓글 필터</span><span class="pk">6.3% <small>정상 댓글 오차단 (1.0은 100%)</small></span><span class="go"><svg aria-hidden="true"
+</svg></span></a><a class="prow rv" href="#just-make-it" style="--d:160ms"><span class="no">03</span><span class="pn">Just-Make-It</span><span class="pt">사장님이 문구 몇 줄만 쓰면, AI가 가게 광고 이미지를 만들어 주는 서비스</span><span class="pk">$3/일 <small>하루 OpenAI 비용 상한</small></span><span class="go"><svg aria-hidden="true"
  
   xmlns="http://www.w3.org/2000/svg"
   width="26"
@@ -308,416 +308,9 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
 .extra{display:flex;gap:14px;align-items:flex-start;margin:48px 0 0;padding:24px;border-radius:18px;background:var(--soft);color:var(--mut);font-size:16px}
 </style>
 
-<section id="just-make-it" class="proj">
-  <div class="wrap">
-    <div class="ph rv"><span class="eb">01 · 모델 서빙</span><h2>Just-Make-It</h2><p class="topic">사장님이 문구 몇 줄만 쓰면, AI가 가게 광고 이미지를 만들어 주는 서비스</p></div>
-    <div class="intro">
-      <div class="col rv"><h3><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="22"
-  height="22"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M12 5v16" />
-  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" />
-</svg>개요</h3><p>디자이너를 따로 쓰기 어려운 소상공인을 위한 광고 이미지 생성 서비스입니다. 사용자가 가게 이름과 홍보 문구를 넣으면 이미지 생성 모델이 광고 이미지를 만들고 문구를 다듬어 줍니다. 저는 이 모델들을 웹에서 쓸 수 있게 연결하는 서빙 서버를 맡았습니다.</p><div class="chips"><span class="chip">2026.10.19 – 11.12</span><span class="chip">팀 4인</span></div><div class="techs"><span class="tech"><svg aria-hidden="true" width="18" height="18" fill="#3776AB" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Python</title><path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/></svg>Python</span><span class="tech"><svg aria-hidden="true" width="18" height="18" fill="#009688" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>FastAPI</title><path d="M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896"/></svg>FastAPI</span><span class="tech"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="18"
-  height="18"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" />
-</svg>asyncio</span><span class="tech"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="18"
-  height="18"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
-  <path d="M20 2v4" />
-  <path d="M22 4h-4" />
-  <circle cx="4" cy="20" r="2" />
-</svg>OpenAI API</span><span class="tech"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="18"
-  height="18"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
-  <circle cx="9" cy="9" r="2" />
-  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
-</svg>FLUX.2</span><span class="tech"><svg aria-hidden="true" width="18" height="18" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Ollama</title><path d="M16.361 10.26a.894.894 0 0 0-.558.47l-.072.148.001.207c0 .193.004.217.059.353.076.193.152.312.291.448.24.238.51.3.872.205a.86.86 0 0 0 .517-.436.752.752 0 0 0 .08-.498c-.064-.453-.33-.782-.724-.897a1.06 1.06 0 0 0-.466 0zm-9.203.005c-.305.096-.533.32-.65.639a1.187 1.187 0 0 0-.06.52c.057.309.31.59.598.667.362.095.632.033.872-.205.14-.136.215-.255.291-.448.055-.136.059-.16.059-.353l.001-.207-.072-.148a.894.894 0 0 0-.565-.472 1.02 1.02 0 0 0-.474.007Zm4.184 2c-.131.071-.223.25-.195.383.031.143.157.288.353.407.105.063.112.072.117.136.004.038-.01.146-.029.243-.02.094-.036.194-.036.222.002.074.07.195.143.253.064.052.076.054.255.059.164.005.198.001.264-.03.169-.082.212-.234.15-.525-.052-.243-.042-.28.087-.355.137-.08.281-.219.324-.314a.365.365 0 0 0-.175-.48.394.394 0 0 0-.181-.033c-.126 0-.207.03-.355.124l-.085.053-.053-.032c-.219-.13-.259-.145-.391-.143a.396.396 0 0 0-.193.032zm.39-2.195c-.373.036-.475.05-.654.086-.291.06-.68.195-.951.328-.94.46-1.589 1.226-1.787 2.114-.04.176-.045.234-.045.53 0 .294.005.357.043.524.264 1.16 1.332 2.017 2.714 2.173.3.033 1.596.033 1.896 0 1.11-.125 2.064-.727 2.493-1.571.114-.226.169-.372.22-.602.039-.167.044-.23.044-.523 0-.297-.005-.355-.045-.531-.288-1.29-1.539-2.304-3.072-2.497a6.873 6.873 0 0 0-.855-.031zm.645.937a3.283 3.283 0 0 1 1.44.514c.223.148.537.458.671.662.166.251.26.508.303.82.02.143.01.251-.043.482-.08.345-.332.705-.672.957a3.115 3.115 0 0 1-.689.348c-.382.122-.632.144-1.525.138-.582-.006-.686-.01-.853-.042-.57-.107-1.022-.334-1.35-.68-.264-.28-.385-.535-.45-.946-.03-.192.025-.509.137-.776.136-.326.488-.73.836-.963.403-.269.934-.46 1.422-.512.187-.02.586-.02.773-.002zm-5.503-11a1.653 1.653 0 0 0-.683.298C5.617.74 5.173 1.666 4.985 2.819c-.07.436-.119 1.04-.119 1.503 0 .544.064 1.24.155 1.721.02.107.031.202.023.208a8.12 8.12 0 0 1-.187.152 5.324 5.324 0 0 0-.949 1.02 5.49 5.49 0 0 0-.94 2.339 6.625 6.625 0 0 0-.023 1.357c.091.78.325 1.438.727 2.04l.13.195-.037.064c-.269.452-.498 1.105-.605 1.732-.084.496-.095.629-.095 1.294 0 .67.009.803.088 1.266.095.555.288 1.143.503 1.534.071.128.243.393.264.407.007.003-.014.067-.046.141a7.405 7.405 0 0 0-.548 1.873c-.062.417-.071.552-.071.991 0 .56.031.832.148 1.279L3.42 24h1.478l-.05-.091c-.297-.552-.325-1.575-.068-2.597.117-.472.25-.819.498-1.296l.148-.29v-.177c0-.165-.003-.184-.057-.293a.915.915 0 0 0-.194-.25 1.74 1.74 0 0 1-.385-.543c-.424-.92-.506-2.286-.208-3.451.124-.486.329-.918.544-1.154a.787.787 0 0 0 .223-.531c0-.195-.07-.355-.224-.522a3.136 3.136 0 0 1-.817-1.729c-.14-.96.114-2.005.69-2.834.563-.814 1.353-1.336 2.237-1.475.199-.033.57-.028.776.01.226.04.367.028.512-.041.179-.085.268-.19.374-.431.093-.215.165-.333.36-.576.234-.29.46-.489.822-.729.413-.27.884-.467 1.352-.561.17-.035.25-.04.569-.04.319 0 .398.005.569.04a4.07 4.07 0 0 1 1.914.997c.117.109.398.457.488.602.034.057.095.177.132.267.105.241.195.346.374.43.14.068.286.082.503.045.343-.058.607-.053.943.016 1.144.23 2.14 1.173 2.581 2.437.385 1.108.276 2.267-.296 3.153-.097.15-.193.27-.333.419-.301.322-.301.722-.001 1.053.493.539.801 1.866.708 3.036-.062.772-.26 1.463-.533 1.854a2.096 2.096 0 0 1-.224.258.916.916 0 0 0-.194.25c-.054.109-.057.128-.057.293v.178l.148.29c.248.476.38.823.498 1.295.253 1.008.231 2.01-.059 2.581a.845.845 0 0 0-.044.098c0 .006.329.009.732.009h.73l.02-.074.036-.134c.019-.076.057-.3.088-.516.029-.217.029-1.016 0-1.258-.11-.875-.295-1.57-.597-2.226-.032-.074-.053-.138-.046-.141.008-.005.057-.074.108-.152.376-.569.607-1.284.724-2.228.031-.26.031-1.378 0-1.628-.083-.645-.182-1.082-.348-1.525a6.083 6.083 0 0 0-.329-.7l-.038-.064.131-.194c.402-.604.636-1.262.727-2.04a6.625 6.625 0 0 0-.024-1.358 5.512 5.512 0 0 0-.939-2.339 5.325 5.325 0 0 0-.95-1.02 8.097 8.097 0 0 1-.186-.152.692.692 0 0 1 .023-.208c.208-1.087.201-2.443-.017-3.503-.19-.924-.535-1.658-.98-2.082-.354-.338-.716-.482-1.15-.455-.996.059-1.8 1.205-2.116 3.01a6.805 6.805 0 0 0-.097.726c0 .036-.007.066-.015.066a.96.96 0 0 1-.149-.078A4.857 4.857 0 0 0 12 3.03c-.832 0-1.687.243-2.456.698a.958.958 0 0 1-.148.078c-.008 0-.015-.03-.015-.066a6.71 6.71 0 0 0-.097-.725C8.997 1.392 8.337.319 7.46.048a2.096 2.096 0 0 0-.585-.041Zm.293 1.402c.248.197.523.759.682 1.388.03.113.06.244.069.292.007.047.026.152.041.233.067.365.098.76.102 1.24l.002.475-.12.175-.118.178h-.278c-.324 0-.646.041-.954.124l-.238.06c-.033.007-.038-.003-.057-.144a8.438 8.438 0 0 1 .016-2.323c.124-.788.413-1.501.696-1.711.067-.05.079-.049.157.013zm9.825-.012c.17.126.358.46.498.888.28.854.36 2.028.212 3.145-.019.14-.024.151-.057.144l-.238-.06a3.693 3.693 0 0 0-.954-.124h-.278l-.119-.178-.119-.175.002-.474c.004-.669.066-1.19.214-1.772.157-.623.434-1.185.68-1.382.078-.062.09-.063.159-.012z"/></svg>Ollama</span><span class="tech"><svg aria-hidden="true" width="18" height="18" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>SQLite</title><path d="M21.678.521c-1.032-.92-2.28-.55-3.513.544a8.71 8.71 0 0 0-.547.535c-2.109 2.237-4.066 6.38-4.674 9.544.237.48.422 1.093.544 1.561a13.044 13.044 0 0 1 .164.703s-.019-.071-.096-.296l-.05-.146a1.689 1.689 0 0 0-.033-.08c-.138-.32-.518-.995-.686-1.289-.143.423-.27.818-.376 1.176.484.884.778 2.4.778 2.4s-.025-.099-.147-.442c-.107-.303-.644-1.244-.772-1.464-.217.804-.304 1.346-.226 1.478.152.256.296.698.422 1.186.286 1.1.485 2.44.485 2.44l.017.224a22.41 22.41 0 0 0 .056 2.748c.095 1.146.273 2.13.5 2.657l.155-.084c-.334-1.038-.47-2.399-.41-3.967.09-2.398.642-5.29 1.661-8.304 1.723-4.55 4.113-8.201 6.3-9.945-1.993 1.8-4.692 7.63-5.5 9.788-.904 2.416-1.545 4.684-1.931 6.857.666-2.037 2.821-2.912 2.821-2.912s1.057-1.304 2.292-3.166c-.74.169-1.955.458-2.362.629-.6.251-.762.337-.762.337s1.945-1.184 3.613-1.72C21.695 7.9 24.195 2.767 21.678.521m-18.573.543A1.842 1.842 0 0 0 1.27 2.9v16.608a1.84 1.84 0 0 0 1.835 1.834h9.418a22.953 22.953 0 0 1-.052-2.707c-.006-.062-.011-.141-.016-.2a27.01 27.01 0 0 0-.473-2.378c-.121-.47-.275-.898-.369-1.057-.116-.197-.098-.31-.097-.432 0-.12.015-.245.037-.386a9.98 9.98 0 0 1 .234-1.045l.217-.028c-.017-.035-.014-.065-.031-.097l-.041-.381a32.8 32.8 0 0 1 .382-1.194l.2-.019c-.008-.016-.01-.038-.018-.053l-.043-.316c.63-3.28 2.587-7.443 4.8-9.791.066-.069.133-.128.198-.194Z"/></svg>SQLite</span><span class="tech"><svg aria-hidden="true" width="18" height="18" fill="#2496ED" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Docker</title><path d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z"/></svg>Docker</span><span class="tech"><svg aria-hidden="true" width="18" height="18" fill="#0A9EDC" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Pytest</title><path d="M2.6152 0v.8867h3.8399V0zm5.0215 0v.8867h3.8418V0zm4.957 0v.8867h3.8418V0zm4.9356 0v.8867h3.8418V0zM2.4473 1.8945a.935.935 0 0 0-.9356.9356c0 .517.4185.9375.9356.9375h19.1054c.5171 0 .9356-.4204.9356-.9375a.935.935 0 0 0-.9356-.9356zm.168 2.8477V24H6.455V4.7422zm5.0214 0V20.543h3.8418V4.7422zm4.957 0V15.291h3.8497V4.7422zm4.9356 0v6.4941h3.8418V4.7422z"/></svg>pytest</span></div></div>
-      <div class="col rv" style="--d:120ms"><h3><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="22"
-  height="22"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <circle cx="12" cy="12" r="10" />
-  <circle cx="12" cy="12" r="6" />
-  <circle cx="12" cy="12" r="2" />
-</svg>팀의 목표</h3><p class="goal">비용이 거의 들지 않는 선에서, 여러 사람이 동시에 써도 멈추지 않는 광고 생성 서비스를 릴리스하기</p><h3 style="margin-top:28px"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="22"
-  height="22"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
-  <circle cx="12" cy="7" r="4" />
-</svg>내 역할</h3><p>모델 서빙 담당 — 서빙 서버 설계·구현, 테스트, 배포 문제 해결</p></div>
-      <aside class="gl rv" style="--d:240ms"><h3><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="22"
-  height="22"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
-  <path d="M9 18h6" />
-  <path d="M10 22h4" />
-</svg>용어 설명</h3><ul><li><b>서빙</b>학습된 AI 모델을 사람들이 웹이나 앱에서 바로 쓸 수 있게 연결해 주는 일</li><li><b>작업 큐</b>요청을 줄 세워 한 번에 하나씩 처리하는 대기열</li><li><b>대체 모델</b>기본 모델이 오래 걸리면 대신 응답하는 예비 모델</li></ul></aside>
-    </div>
-    
-    <h3 class="sh rv"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="22"
-  height="22"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" />
-  <circle cx="18" cy="19" r="3" />
-  <circle cx="6" cy="5" r="3" />
-</svg>요청 처리 흐름</h3>
-    <div class="flow"><div class="node rv" style="--d:0ms"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="30"
-  height="30"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
-  <circle cx="12" cy="7" r="4" />
-</svg><b>사용자 요청</b><span>문구 입력 → 생성 요청</span></div><div class="arrow rv" style="--d:60ms"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="22"
-  height="22"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 12h14" />
-  <path d="m12 5 7 7-7 7" />
-</svg></div><div class="node rv" style="--d:120ms"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="30"
-  height="30"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
-  <path d="m9 12 2 2 4-4" />
-</svg><b>입력 확인</b><span>형식 검증 · 사용자별 하루 한도</span></div><div class="arrow rv" style="--d:180ms"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="22"
-  height="22"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 12h14" />
-  <path d="m12 5 7 7-7 7" />
-</svg></div><div class="node rv hl" style="--d:240ms"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="30"
-  height="30"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <line x1="10" x2="14" y1="2" y2="2" />
-  <line x1="12" x2="15" y1="14" y2="11" />
-  <circle cx="12" cy="14" r="8" />
-</svg><b>마감 시각 부여</b><span>생성 90초 · 문구 60초 안에 끝내기</span></div><div class="arrow rv" style="--d:300ms"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="22"
-  height="22"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 12h14" />
-  <path d="m12 5 7 7-7 7" />
-</svg></div><div class="node rv hl" style="--d:360ms"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="30"
-  height="30"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
-  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
-  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" />
-</svg><b>작업 큐</b><span>GPU 1장 → 한 번에 1건씩</span></div><div class="arrow rv" style="--d:420ms"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="22"
-  height="22"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 12h14" />
-  <path d="m12 5 7 7-7 7" />
-</svg></div><div class="node rv" style="--d:480ms"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="30"
-  height="30"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M12 20v2" />
-  <path d="M12 2v2" />
-  <path d="M17 20v2" />
-  <path d="M17 2v2" />
-  <path d="M2 12h2" />
-  <path d="M2 17h2" />
-  <path d="M2 7h2" />
-  <path d="M20 12h2" />
-  <path d="M20 17h2" />
-  <path d="M20 7h2" />
-  <path d="M7 20v2" />
-  <path d="M7 2v2" />
-  <rect x="4" y="4" width="16" height="16" rx="2" />
-  <rect x="8" y="8" width="8" height="8" rx="1" />
-</svg><b>로컬 모델 / 대체 모델</b><span>30초 넘게 기다리면 OpenAI로</span></div></div>
-    
-    <h3 class="sh rv"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="22"
-  height="22"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
-</svg>문제와 해결</h3>
-    <div class="pgrid"><article class="pc rv" style="--d:0ms">
-          <div class="pci"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="34"
-  height="34"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M13.744 17.736a6 6 0 1 1-7.48-7.48" />
-  <path d="M15 6h1v4" />
-  <path d="m6.134 14.768.866-.5 2 3.464" />
-  <circle cx="16" cy="8" r="6" />
-</svg></div>
-          <h4>GPU 1장으로 동시 요청 처리</h4>
-          <dl><dt>문제</dt><dd>GPU 1장과 크레딧 30달러로 여러 사용자의 이미지 생성 요청을 처리해야 했습니다.</dd><dt>해결</dt><dd>요청을 줄 세우는 작업 큐를 만들고, 30초 넘게 기다리면 대체 모델로 넘겼습니다. 유료 호출이 늘지 않도록 하루 비용 상한과 사용자별 한도를 함께 두었습니다.</dd><dt>결과</dt><dd class="res">하루 OpenAI 비용 $3 이내</dd></dl>
-        </article><article class="pc rv" style="--d:120ms">
-          <div class="pci"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="34"
-  height="34"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <line x1="10" x2="14" y1="2" y2="2" />
-  <line x1="12" x2="15" y1="14" y2="11" />
-  <circle cx="12" cy="14" r="8" />
-</svg></div>
-          <h4>시간 초과된 요청이 계속 실행됨</h4>
-          <dl><dt>문제</dt><dd>화면은 120초가 지나면 연결을 끊는데, 서버는 그 요청을 계속 처리하며 GPU와 비용을 쓰고 있었습니다.</dd><dt>해결</dt><dd>요청마다 마감 시각을 정해 모델을 부르기 직전까지 전달하고, 시간이 다 된 요청은 실행하지 않게 했습니다.</dd><dt>결과</dt><dd class="res">포기된 요청의 낭비 중단</dd></dl>
-        </article><article class="pc rv" style="--d:0ms">
-          <div class="pci"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="34"
-  height="34"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M12 20v-9" />
-  <path d="M14 7a4 4 0 0 1 4 4v3a6 6 0 0 1-12 0v-3a4 4 0 0 1 4-4z" />
-  <path d="M14.12 3.88 16 2" />
-  <path d="M21 21a4 4 0 0 0-3.81-4" />
-  <path d="M21 5a4 4 0 0 1-3.55 3.97" />
-  <path d="M22 13h-4" />
-  <path d="M3 21a4 4 0 0 1 3.81-4" />
-  <path d="M3 5a4 4 0 0 0 3.55 3.97" />
-  <path d="M6 13H2" />
-  <path d="m8 2 1.88 1.88" />
-  <path d="M9 7.13V6a3 3 0 1 1 6 0v1.13" />
-</svg></div>
-          <h4>배포 후 무료 요청이 유료로 처리됨</h4>
-          <dl><dt>문제</dt><dd>서버에 라이브러리 하나가 빠져 로컬 모델이 실행되지 않았고, 오류 없이 모든 요청이 유료 모델로 넘어가고 있었습니다.</dd><dt>해결</dt><dd>원인을 찾아 고치고, 대체 모델로 넘어갈 때마다 기록이 남도록 바꿨습니다.</dd><dt>결과</dt><dd class="res">기본 생성 비용 0원</dd></dl>
-        </article><article class="pc rv" style="--d:120ms">
-          <div class="pci"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="34"
-  height="34"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" />
-  <path d="M6.453 15h11.094" />
-  <path d="M8.5 2h7" />
-</svg></div>
-          <h4>모델 없이 테스트할 환경 부족</h4>
-          <dl><dt>문제</dt><dd>GPU나 API 키가 없는 팀원은 서버 기능을 확인할 수 없어 서로 기다려야 했습니다.</dd><dt>해결</dt><dd>실제 모델 대신 정해진 결과를 돌려주는 가짜 생성기를 만들고, 그 위에 테스트를 쌓았습니다.</dd><dt>결과</dt><dd class="res">테스트 약 215개 · 누구나 로컬 검증</dd></dl>
-        </article></div>
-    <h3 class="sh rv"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="22"
-  height="22"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M3 3v16a2 2 0 0 0 2 2h16" />
-  <path d="M18 17V9" />
-  <path d="M13 17V5" />
-  <path d="M8 17v-3" />
-</svg>결과</h3>
-    <div class="stats"><div class="stat rv"><div class="n">$<span class="cnt" data-to="3">3</span>/일</div><div class="l">하루 OpenAI 비용 상한</div></div><div class="stat rv"><div class="n"><span class="cnt" data-to="0">0</span>원</div><div class="l">기본 생성 비용</div></div><div class="stat rv"><div class="n"><span class="cnt" data-to="20">20</span>개</div><div class="l">직접 구현한 서빙 엔드포인트</div></div><div class="stat rv"><div class="n"><span class="cnt" data-to="215">215</span>개</div><div class="l">작성한 테스트</div></div></div>
-    
-    <p class="extra rv"><svg aria-hidden="true"
- 
-  xmlns="http://www.w3.org/2000/svg"
-  width="22"
-  height="22"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.6"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
-  <path d="M20 2v4" />
-  <path d="M22 4h-4" />
-  <circle cx="4" cy="20" r="2" />
-</svg><span>글자 표현 방식 8종을 같은 조건으로 비교하는 실험에서, 조건이 한쪽에 유리하게 짜여 있던 문제를 찾아 다시 실험했고 그 결과로 ‘AI로 꾸미기’ 기능을 만들었습니다. 2026년 11월 12일 서비스를 예정대로 릴리스했습니다.</span></p>
-  </div>
-</section>
 <section id="bidfit" class="proj dark">
   <div class="wrap">
-    <div class="ph rv"><span class="eb">02 · 검색 증강 생성(RAG)</span><h2>입찰메이트</h2><p class="topic">공공입찰 제안요청서 100여 건 속에서, 컨설턴트가 찾는 답을 근거와 함께 찾아 주는 AI</p></div>
+    <div class="ph rv"><span class="eb">01 · 검색 증강 생성(RAG)</span><h2>입찰메이트</h2><p class="topic">공공입찰 제안요청서 100여 건 속에서, 컨설턴트가 찾는 답을 근거와 함께 찾아 주는 AI</p></div>
     <div class="intro">
       <div class="col rv"><h3><svg aria-hidden="true"
  
@@ -1158,7 +751,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
 </section>
 <section id="cleanbot" class="proj">
   <div class="wrap">
-    <div class="ph rv"><span class="eb">03 · 자연어 처리 · 수상작 재검증</span><h2>AI 클린봇</h2><p class="topic">같은 댓글도 사람마다 다르게 불쾌하다는 점을 반영한, 개인 맞춤 악성 댓글 필터</p></div>
+    <div class="ph rv"><span class="eb">02 · 자연어 처리 · 수상작 재검증</span><h2>AI 클린봇</h2><p class="topic">같은 댓글도 사람마다 다르게 불쾌하다는 점을 반영한, 개인 맞춤 악성 댓글 필터</p></div>
     <div class="intro">
       <div class="col rv"><h3><svg aria-hidden="true"
  
@@ -1610,6 +1203,413 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="M22 4h-4" />
   <circle cx="4" cy="20" r="2" />
 </svg><span>공개 모델(kor_unsmile)과의 차이는 신뢰구간이 겹쳐서 “이겼다”가 아니라 “동급”이라고 판단했습니다. 같은 모델도 기준점에 따라 오차단 6%·차단 41%에서 오차단 14%·차단 72%까지 달라집니다. 어느 쪽이 맞는지는 사람마다 다르다는 점이, 개인 맞춤이 필요한 근거입니다.</span></p>
+  </div>
+</section>
+<section id="just-make-it" class="proj dark">
+  <div class="wrap">
+    <div class="ph rv"><span class="eb">03 · 모델 서빙</span><h2>Just-Make-It</h2><p class="topic">사장님이 문구 몇 줄만 쓰면, AI가 가게 광고 이미지를 만들어 주는 서비스</p></div>
+    <div class="intro">
+      <div class="col rv"><h3><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" />
+</svg>개요</h3><p>디자이너를 따로 쓰기 어려운 소상공인을 위한 광고 이미지 생성 서비스입니다. 사용자가 가게 이름과 홍보 문구를 넣으면 이미지 생성 모델이 광고 이미지를 만들고 문구를 다듬어 줍니다. 저는 이 모델들을 웹에서 쓸 수 있게 연결하는 서빙 서버를 맡았습니다.</p><div class="chips"><span class="chip">2026.10.19 – 11.12</span><span class="chip">팀 4인</span></div><div class="techs"><span class="tech"><svg aria-hidden="true" width="18" height="18" fill="#3776AB" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Python</title><path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/></svg>Python</span><span class="tech"><svg aria-hidden="true" width="18" height="18" fill="#009688" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>FastAPI</title><path d="M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896"/></svg>FastAPI</span><span class="tech"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" />
+</svg>asyncio</span><span class="tech"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>OpenAI API</span><span class="tech"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+  <circle cx="9" cy="9" r="2" />
+  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+</svg>FLUX.2</span><span class="tech"><svg aria-hidden="true" width="18" height="18" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Ollama</title><path d="M16.361 10.26a.894.894 0 0 0-.558.47l-.072.148.001.207c0 .193.004.217.059.353.076.193.152.312.291.448.24.238.51.3.872.205a.86.86 0 0 0 .517-.436.752.752 0 0 0 .08-.498c-.064-.453-.33-.782-.724-.897a1.06 1.06 0 0 0-.466 0zm-9.203.005c-.305.096-.533.32-.65.639a1.187 1.187 0 0 0-.06.52c.057.309.31.59.598.667.362.095.632.033.872-.205.14-.136.215-.255.291-.448.055-.136.059-.16.059-.353l.001-.207-.072-.148a.894.894 0 0 0-.565-.472 1.02 1.02 0 0 0-.474.007Zm4.184 2c-.131.071-.223.25-.195.383.031.143.157.288.353.407.105.063.112.072.117.136.004.038-.01.146-.029.243-.02.094-.036.194-.036.222.002.074.07.195.143.253.064.052.076.054.255.059.164.005.198.001.264-.03.169-.082.212-.234.15-.525-.052-.243-.042-.28.087-.355.137-.08.281-.219.324-.314a.365.365 0 0 0-.175-.48.394.394 0 0 0-.181-.033c-.126 0-.207.03-.355.124l-.085.053-.053-.032c-.219-.13-.259-.145-.391-.143a.396.396 0 0 0-.193.032zm.39-2.195c-.373.036-.475.05-.654.086-.291.06-.68.195-.951.328-.94.46-1.589 1.226-1.787 2.114-.04.176-.045.234-.045.53 0 .294.005.357.043.524.264 1.16 1.332 2.017 2.714 2.173.3.033 1.596.033 1.896 0 1.11-.125 2.064-.727 2.493-1.571.114-.226.169-.372.22-.602.039-.167.044-.23.044-.523 0-.297-.005-.355-.045-.531-.288-1.29-1.539-2.304-3.072-2.497a6.873 6.873 0 0 0-.855-.031zm.645.937a3.283 3.283 0 0 1 1.44.514c.223.148.537.458.671.662.166.251.26.508.303.82.02.143.01.251-.043.482-.08.345-.332.705-.672.957a3.115 3.115 0 0 1-.689.348c-.382.122-.632.144-1.525.138-.582-.006-.686-.01-.853-.042-.57-.107-1.022-.334-1.35-.68-.264-.28-.385-.535-.45-.946-.03-.192.025-.509.137-.776.136-.326.488-.73.836-.963.403-.269.934-.46 1.422-.512.187-.02.586-.02.773-.002zm-5.503-11a1.653 1.653 0 0 0-.683.298C5.617.74 5.173 1.666 4.985 2.819c-.07.436-.119 1.04-.119 1.503 0 .544.064 1.24.155 1.721.02.107.031.202.023.208a8.12 8.12 0 0 1-.187.152 5.324 5.324 0 0 0-.949 1.02 5.49 5.49 0 0 0-.94 2.339 6.625 6.625 0 0 0-.023 1.357c.091.78.325 1.438.727 2.04l.13.195-.037.064c-.269.452-.498 1.105-.605 1.732-.084.496-.095.629-.095 1.294 0 .67.009.803.088 1.266.095.555.288 1.143.503 1.534.071.128.243.393.264.407.007.003-.014.067-.046.141a7.405 7.405 0 0 0-.548 1.873c-.062.417-.071.552-.071.991 0 .56.031.832.148 1.279L3.42 24h1.478l-.05-.091c-.297-.552-.325-1.575-.068-2.597.117-.472.25-.819.498-1.296l.148-.29v-.177c0-.165-.003-.184-.057-.293a.915.915 0 0 0-.194-.25 1.74 1.74 0 0 1-.385-.543c-.424-.92-.506-2.286-.208-3.451.124-.486.329-.918.544-1.154a.787.787 0 0 0 .223-.531c0-.195-.07-.355-.224-.522a3.136 3.136 0 0 1-.817-1.729c-.14-.96.114-2.005.69-2.834.563-.814 1.353-1.336 2.237-1.475.199-.033.57-.028.776.01.226.04.367.028.512-.041.179-.085.268-.19.374-.431.093-.215.165-.333.36-.576.234-.29.46-.489.822-.729.413-.27.884-.467 1.352-.561.17-.035.25-.04.569-.04.319 0 .398.005.569.04a4.07 4.07 0 0 1 1.914.997c.117.109.398.457.488.602.034.057.095.177.132.267.105.241.195.346.374.43.14.068.286.082.503.045.343-.058.607-.053.943.016 1.144.23 2.14 1.173 2.581 2.437.385 1.108.276 2.267-.296 3.153-.097.15-.193.27-.333.419-.301.322-.301.722-.001 1.053.493.539.801 1.866.708 3.036-.062.772-.26 1.463-.533 1.854a2.096 2.096 0 0 1-.224.258.916.916 0 0 0-.194.25c-.054.109-.057.128-.057.293v.178l.148.29c.248.476.38.823.498 1.295.253 1.008.231 2.01-.059 2.581a.845.845 0 0 0-.044.098c0 .006.329.009.732.009h.73l.02-.074.036-.134c.019-.076.057-.3.088-.516.029-.217.029-1.016 0-1.258-.11-.875-.295-1.57-.597-2.226-.032-.074-.053-.138-.046-.141.008-.005.057-.074.108-.152.376-.569.607-1.284.724-2.228.031-.26.031-1.378 0-1.628-.083-.645-.182-1.082-.348-1.525a6.083 6.083 0 0 0-.329-.7l-.038-.064.131-.194c.402-.604.636-1.262.727-2.04a6.625 6.625 0 0 0-.024-1.358 5.512 5.512 0 0 0-.939-2.339 5.325 5.325 0 0 0-.95-1.02 8.097 8.097 0 0 1-.186-.152.692.692 0 0 1 .023-.208c.208-1.087.201-2.443-.017-3.503-.19-.924-.535-1.658-.98-2.082-.354-.338-.716-.482-1.15-.455-.996.059-1.8 1.205-2.116 3.01a6.805 6.805 0 0 0-.097.726c0 .036-.007.066-.015.066a.96.96 0 0 1-.149-.078A4.857 4.857 0 0 0 12 3.03c-.832 0-1.687.243-2.456.698a.958.958 0 0 1-.148.078c-.008 0-.015-.03-.015-.066a6.71 6.71 0 0 0-.097-.725C8.997 1.392 8.337.319 7.46.048a2.096 2.096 0 0 0-.585-.041Zm.293 1.402c.248.197.523.759.682 1.388.03.113.06.244.069.292.007.047.026.152.041.233.067.365.098.76.102 1.24l.002.475-.12.175-.118.178h-.278c-.324 0-.646.041-.954.124l-.238.06c-.033.007-.038-.003-.057-.144a8.438 8.438 0 0 1 .016-2.323c.124-.788.413-1.501.696-1.711.067-.05.079-.049.157.013zm9.825-.012c.17.126.358.46.498.888.28.854.36 2.028.212 3.145-.019.14-.024.151-.057.144l-.238-.06a3.693 3.693 0 0 0-.954-.124h-.278l-.119-.178-.119-.175.002-.474c.004-.669.066-1.19.214-1.772.157-.623.434-1.185.68-1.382.078-.062.09-.063.159-.012z"/></svg>Ollama</span><span class="tech"><svg aria-hidden="true" width="18" height="18" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>SQLite</title><path d="M21.678.521c-1.032-.92-2.28-.55-3.513.544a8.71 8.71 0 0 0-.547.535c-2.109 2.237-4.066 6.38-4.674 9.544.237.48.422 1.093.544 1.561a13.044 13.044 0 0 1 .164.703s-.019-.071-.096-.296l-.05-.146a1.689 1.689 0 0 0-.033-.08c-.138-.32-.518-.995-.686-1.289-.143.423-.27.818-.376 1.176.484.884.778 2.4.778 2.4s-.025-.099-.147-.442c-.107-.303-.644-1.244-.772-1.464-.217.804-.304 1.346-.226 1.478.152.256.296.698.422 1.186.286 1.1.485 2.44.485 2.44l.017.224a22.41 22.41 0 0 0 .056 2.748c.095 1.146.273 2.13.5 2.657l.155-.084c-.334-1.038-.47-2.399-.41-3.967.09-2.398.642-5.29 1.661-8.304 1.723-4.55 4.113-8.201 6.3-9.945-1.993 1.8-4.692 7.63-5.5 9.788-.904 2.416-1.545 4.684-1.931 6.857.666-2.037 2.821-2.912 2.821-2.912s1.057-1.304 2.292-3.166c-.74.169-1.955.458-2.362.629-.6.251-.762.337-.762.337s1.945-1.184 3.613-1.72C21.695 7.9 24.195 2.767 21.678.521m-18.573.543A1.842 1.842 0 0 0 1.27 2.9v16.608a1.84 1.84 0 0 0 1.835 1.834h9.418a22.953 22.953 0 0 1-.052-2.707c-.006-.062-.011-.141-.016-.2a27.01 27.01 0 0 0-.473-2.378c-.121-.47-.275-.898-.369-1.057-.116-.197-.098-.31-.097-.432 0-.12.015-.245.037-.386a9.98 9.98 0 0 1 .234-1.045l.217-.028c-.017-.035-.014-.065-.031-.097l-.041-.381a32.8 32.8 0 0 1 .382-1.194l.2-.019c-.008-.016-.01-.038-.018-.053l-.043-.316c.63-3.28 2.587-7.443 4.8-9.791.066-.069.133-.128.198-.194Z"/></svg>SQLite</span><span class="tech"><svg aria-hidden="true" width="18" height="18" fill="#2496ED" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Docker</title><path d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z"/></svg>Docker</span><span class="tech"><svg aria-hidden="true" width="18" height="18" fill="#0A9EDC" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Pytest</title><path d="M2.6152 0v.8867h3.8399V0zm5.0215 0v.8867h3.8418V0zm4.957 0v.8867h3.8418V0zm4.9356 0v.8867h3.8418V0zM2.4473 1.8945a.935.935 0 0 0-.9356.9356c0 .517.4185.9375.9356.9375h19.1054c.5171 0 .9356-.4204.9356-.9375a.935.935 0 0 0-.9356-.9356zm.168 2.8477V24H6.455V4.7422zm5.0214 0V20.543h3.8418V4.7422zm4.957 0V15.291h3.8497V4.7422zm4.9356 0v6.4941h3.8418V4.7422z"/></svg>pytest</span></div></div>
+      <div class="col rv" style="--d:120ms"><h3><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <circle cx="12" cy="12" r="6" />
+  <circle cx="12" cy="12" r="2" />
+</svg>팀의 목표</h3><p class="goal">비용이 거의 들지 않는 선에서, 여러 사람이 동시에 써도 멈추지 않는 광고 생성 서비스를 릴리스하기</p><h3 style="margin-top:28px"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" />
+</svg>내 역할</h3><p>모델 서빙 담당 — 서빙 서버 설계·구현, 테스트, 배포 문제 해결</p></div>
+      <aside class="gl rv" style="--d:240ms"><h3><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+  <path d="M9 18h6" />
+  <path d="M10 22h4" />
+</svg>용어 설명</h3><ul><li><b>서빙</b>학습된 AI 모델을 사람들이 웹이나 앱에서 바로 쓸 수 있게 연결해 주는 일</li><li><b>작업 큐</b>요청을 줄 세워 한 번에 하나씩 처리하는 대기열</li><li><b>대체 모델</b>기본 모델이 오래 걸리면 대신 응답하는 예비 모델</li></ul></aside>
+    </div>
+    
+    <h3 class="sh rv"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" />
+  <circle cx="18" cy="19" r="3" />
+  <circle cx="6" cy="5" r="3" />
+</svg>요청 처리 흐름</h3>
+    <div class="flow"><div class="node rv" style="--d:0ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" />
+</svg><b>사용자 요청</b><span>문구 입력 → 생성 요청</span></div><div class="arrow rv" style="--d:60ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node rv" style="--d:120ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" />
+</svg><b>입력 확인</b><span>형식 검증 · 사용자별 하루 한도</span></div><div class="arrow rv" style="--d:180ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node rv hl" style="--d:240ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <line x1="10" x2="14" y1="2" y2="2" />
+  <line x1="12" x2="15" y1="14" y2="11" />
+  <circle cx="12" cy="14" r="8" />
+</svg><b>마감 시각 부여</b><span>생성 90초 · 문구 60초 안에 끝내기</span></div><div class="arrow rv" style="--d:300ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node rv hl" style="--d:360ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" />
+</svg><b>작업 큐</b><span>GPU 1장 → 한 번에 1건씩</span></div><div class="arrow rv" style="--d:420ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node rv" style="--d:480ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 20v2" />
+  <path d="M12 2v2" />
+  <path d="M17 20v2" />
+  <path d="M17 2v2" />
+  <path d="M2 12h2" />
+  <path d="M2 17h2" />
+  <path d="M2 7h2" />
+  <path d="M20 12h2" />
+  <path d="M20 17h2" />
+  <path d="M20 7h2" />
+  <path d="M7 20v2" />
+  <path d="M7 2v2" />
+  <rect x="4" y="4" width="16" height="16" rx="2" />
+  <rect x="8" y="8" width="8" height="8" rx="1" />
+</svg><b>로컬 모델 / 대체 모델</b><span>30초 넘게 기다리면 OpenAI로</span></div></div>
+    
+    <h3 class="sh rv"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
+</svg>문제와 해결</h3>
+    <div class="pgrid"><article class="pc rv" style="--d:0ms">
+          <div class="pci"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13.744 17.736a6 6 0 1 1-7.48-7.48" />
+  <path d="M15 6h1v4" />
+  <path d="m6.134 14.768.866-.5 2 3.464" />
+  <circle cx="16" cy="8" r="6" />
+</svg></div>
+          <h4>GPU 1장으로 동시 요청 처리</h4>
+          <dl><dt>문제</dt><dd>GPU 1장과 크레딧 30달러로 여러 사용자의 이미지 생성 요청을 처리해야 했습니다.</dd><dt>해결</dt><dd>요청을 줄 세우는 작업 큐를 만들고, 30초 넘게 기다리면 대체 모델로 넘겼습니다. 유료 호출이 늘지 않도록 하루 비용 상한과 사용자별 한도를 함께 두었습니다.</dd><dt>결과</dt><dd class="res">하루 OpenAI 비용 $3 이내</dd></dl>
+        </article><article class="pc rv" style="--d:120ms">
+          <div class="pci"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <line x1="10" x2="14" y1="2" y2="2" />
+  <line x1="12" x2="15" y1="14" y2="11" />
+  <circle cx="12" cy="14" r="8" />
+</svg></div>
+          <h4>시간 초과된 요청이 계속 실행됨</h4>
+          <dl><dt>문제</dt><dd>화면은 120초가 지나면 연결을 끊는데, 서버는 그 요청을 계속 처리하며 GPU와 비용을 쓰고 있었습니다.</dd><dt>해결</dt><dd>요청마다 마감 시각을 정해 모델을 부르기 직전까지 전달하고, 시간이 다 된 요청은 실행하지 않게 했습니다.</dd><dt>결과</dt><dd class="res">포기된 요청의 낭비 중단</dd></dl>
+        </article><article class="pc rv" style="--d:0ms">
+          <div class="pci"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 20v-9" />
+  <path d="M14 7a4 4 0 0 1 4 4v3a6 6 0 0 1-12 0v-3a4 4 0 0 1 4-4z" />
+  <path d="M14.12 3.88 16 2" />
+  <path d="M21 21a4 4 0 0 0-3.81-4" />
+  <path d="M21 5a4 4 0 0 1-3.55 3.97" />
+  <path d="M22 13h-4" />
+  <path d="M3 21a4 4 0 0 1 3.81-4" />
+  <path d="M3 5a4 4 0 0 0 3.55 3.97" />
+  <path d="M6 13H2" />
+  <path d="m8 2 1.88 1.88" />
+  <path d="M9 7.13V6a3 3 0 1 1 6 0v1.13" />
+</svg></div>
+          <h4>배포 후 무료 요청이 유료로 처리됨</h4>
+          <dl><dt>문제</dt><dd>서버에 라이브러리 하나가 빠져 로컬 모델이 실행되지 않았고, 오류 없이 모든 요청이 유료 모델로 넘어가고 있었습니다.</dd><dt>해결</dt><dd>원인을 찾아 고치고, 대체 모델로 넘어갈 때마다 기록이 남도록 바꿨습니다.</dd><dt>결과</dt><dd class="res">기본 생성 비용 0원</dd></dl>
+        </article><article class="pc rv" style="--d:120ms">
+          <div class="pci"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" />
+  <path d="M6.453 15h11.094" />
+  <path d="M8.5 2h7" />
+</svg></div>
+          <h4>모델 없이 테스트할 환경 부족</h4>
+          <dl><dt>문제</dt><dd>GPU나 API 키가 없는 팀원은 서버 기능을 확인할 수 없어 서로 기다려야 했습니다.</dd><dt>해결</dt><dd>실제 모델 대신 정해진 결과를 돌려주는 가짜 생성기를 만들고, 그 위에 테스트를 쌓았습니다.</dd><dt>결과</dt><dd class="res">테스트 약 215개 · 누구나 로컬 검증</dd></dl>
+        </article></div>
+    <h3 class="sh rv"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+  <path d="M18 17V9" />
+  <path d="M13 17V5" />
+  <path d="M8 17v-3" />
+</svg>결과</h3>
+    <div class="stats"><div class="stat rv"><div class="n">$<span class="cnt" data-to="3">3</span>/일</div><div class="l">하루 OpenAI 비용 상한</div></div><div class="stat rv"><div class="n"><span class="cnt" data-to="0">0</span>원</div><div class="l">기본 생성 비용</div></div><div class="stat rv"><div class="n"><span class="cnt" data-to="20">20</span>개</div><div class="l">직접 구현한 서빙 엔드포인트</div></div><div class="stat rv"><div class="n"><span class="cnt" data-to="215">215</span>개</div><div class="l">작성한 테스트</div></div></div>
+    
+    <p class="extra rv"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg><span>글자 표현 방식 8종을 같은 조건으로 비교하는 실험에서, 조건이 한쪽에 유리하게 짜여 있던 문제를 찾아 다시 실험했고 그 결과로 ‘AI로 꾸미기’ 기능을 만들었습니다. 2026년 11월 12일 서비스를 예정대로 릴리스했습니다.</span></p>
   </div>
 </section>
 
