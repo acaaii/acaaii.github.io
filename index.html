@@ -1,0 +1,1634 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>장한빈 포트폴리오</title>
+<meta name="claude:search" content="신입 AI 엔지니어의 프로젝트 포트폴리오 웹페이지. 광고 이미지 생성 서비스의 모델 서빙, 공공입찰 문서 RAG, 알약 객체 탐지, 개인 맞춤 악성 댓글 필터 네 프로젝트를 주제, 개요, 팀의 목표, 문제와 해결, 결과 순서로 보여 준다. 흰 바탕과 짙은 회색 구간이 번갈아 나오는 미니멀한 레이아웃에 은은한 파스텔 빛줄기와 스크롤 모션이 있다.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#111;--mut:#6b6b6b;--line:#e2e2e2;--soft:#f5f6f8;--dk:#1a1a1a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Inter Tight","Noto Sans KR",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+a{color:inherit;text-decoration:none}
+svg{flex:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1) var(--d,0ms),transform .8s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.82);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+nav.sc{border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+nav .me{font-weight:500;letter-spacing:-.01em}
+nav .links{display:flex;gap:26px;font-size:15px;color:var(--mut)}
+nav .links a:hover{color:var(--ink)}
+@media(max-width:760px){nav .links{display:none}}
+</style>
+<nav id="nav"><div class="wrap"><a class="me" href="#top">장한빈</a><div class="links"><a href="#projects">Projects</a><a href="#just-make-it">Just-Make-It</a><a href="#bidfit">입찰메이트</a><a href="#health-eat">헬스잇</a><a href="#cleanbot">AI 클린봇</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{position:relative;overflow:hidden;min-height:calc(100vh - 64px);display:flex;flex-direction:column;justify-content:center;padding:80px 0 60px}
+.streaks{position:absolute;inset:-10% -10%;pointer-events:none;z-index:0}
+.streaks i{position:absolute;border-radius:50%;filter:blur(60px);opacity:.75;animation:drift 18s ease-in-out infinite alternate}
+.streaks i:nth-child(1){width:120%;height:220px;left:-10%;top:58%;transform:rotate(-14deg);background:linear-gradient(90deg,#bfe3ff,#eaf4ff 55%,#ffd9c2)}
+.streaks i:nth-child(2){width:90%;height:60px;left:5%;top:66%;transform:rotate(-16deg);background:linear-gradient(90deg,#7ec3ff,#d6ecff 60%,#ffc7a8);filter:blur(22px);animation-duration:12s}
+.streaks i:nth-child(3){width:70%;height:260px;right:-20%;top:10%;transform:rotate(28deg);background:linear-gradient(90deg,#e8f2ff,#cfe7ff);animation-duration:22s}
+@keyframes drift{from{translate:-3% 0}to{translate:3% -4%}}
+.hero .wrap{position:relative;z-index:1}
+.eb{font-size:15px;color:var(--mut)}
+.hero h1{font-size:clamp(44px,7.4vw,104px);font-weight:500;letter-spacing:-.04em;line-height:1.02;margin:22px 0 0}
+.hero p.lead{font-size:clamp(18px,1.6vw,22px);color:var(--mut);max-width:720px;margin:28px 0 0}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.btn{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 22px;border-radius:40px;border:1px solid var(--ink);font-size:16px;transition:background .25s,color .25s}
+.btn.f{background:var(--ink);color:#fff}
+.btn:hover{background:var(--ink);color:#fff}
+.hstats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:72px;border-top:1px solid var(--line);padding-top:28px}
+@media(max-width:860px){.hstats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat .n{font-size:clamp(34px,4.2vw,60px);font-weight:500;letter-spacing:-.04em;line-height:1}
+.stat .l{font-size:15px;color:var(--mut);margin-top:10px;line-height:1.45}
+</style>
+<header class="hero" id="top">
+  <div class="streaks"><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <div class="eb rv">AI Engineer Portfolio · 2026</div>
+    <h1 class="rv" style="--d:100ms">숫자를 먼저 의심하고,<br>끝까지 돌아가게 만듭니다</h1>
+    <p class="lead rv" style="--d:200ms">데이터 정리부터 평가, 모델 서빙까지 직접 만들어 온 신입 AI 엔지니어 장한빈입니다. 좋은 점수일수록 원인부터 확인하고, 주어진 제약 안에서 실제로 돌아가는 시스템을 만듭니다.</p>
+    <div class="cta rv" style="--d:300ms"><a class="btn f" href="#projects">프로젝트 보기 <svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></a><a class="btn" href="https://github.com/acaaii"><svg aria-hidden="true" width="18" height="18" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>GitHub</title><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> github.com/acaaii</a></div>
+    <div class="hstats">
+      <div class="stat rv"><div class="n">$<span class="cnt" data-to="3">3</span><span style="font-size:.5em">/일</span></div><div class="l">GPU 1장·크레딧 $30 제약에서<br>지킨 하루 비용 상한</div></div>
+      <div class="stat rv" style="--d:100ms"><div class="n"><span class="cnt" data-to="97">97</span>→<span class="cnt" data-to="61">61</span>%</div><div class="l">RAG 점수 뒤에서 찾아낸<br>실제 검색 성능</div></div>
+      <div class="stat rv" style="--d:200ms"><div class="n"><span class="cnt" data-to="350">350</span></div><div class="l">5,800장 전수 검사로<br>걸러낸 라벨 오류</div></div>
+      <div class="stat rv" style="--d:300ms"><div class="n">NIA</div><div class="l">ASK 2025 학부생<br>논문경진대회 원장상</div></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.dark{background:var(--dk);color:#fff;--ink:#fff;--bg:#1a1a1a;--mut:#a3a3a3;--line:#353535;--soft:#232323}
+.values{padding:120px 0}
+.values h2{font-size:clamp(32px,4.6vw,60px);font-weight:500;letter-spacing:-.03em;line-height:1.08;margin:18px 0 0;max-width:900px}
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;margin-top:72px}
+@media(max-width:860px){.vgrid{grid-template-columns:1fr;gap:36px}}
+.vgrid .v{border-top:1px solid var(--line);padding-top:28px}
+.vgrid .v svg{width:52px;height:52px;stroke-width:1.4}
+.vgrid h3{font-size:26px;font-weight:500;letter-spacing:-.015em;margin:22px 0 10px}
+.vgrid p{color:var(--mut);margin:0;font-size:16px}
+</style>
+<section class="values dark">
+  <div class="wrap">
+    <div class="eb rv">How I work</div>
+    <h2 class="rv" style="--d:100ms">점수보다 원인을 먼저 봅니다.<br>모델보다 서비스를 끝까지 봅니다.</h2>
+    <div class="vgrid">
+      <div class="v rv"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="52"
+  height="52"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
+  <circle cx="12" cy="12" r="3" />
+</svg><h3>숫자를 의심하기</h3><p>좋은 점수가 나오면 평가 방식부터 확인합니다. RAG에서 97%라는 점수 뒤의 61%를, 알약 탐지에서 채점 결함을 찾아냈습니다.</p></div>
+      <div class="v rv" style="--d:120ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="52"
+  height="52"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m12 14 4-4" />
+  <path d="M3.34 19a10 10 0 1 1 17.32 0" />
+</svg><h3>제약 안에서 돌아가게</h3><p>GPU 1장, 크레딧 30달러, 120초 제한 같은 현실의 조건을 기준으로 설계하고, 비용과 대기 시간을 숫자로 관리합니다.</p></div>
+      <div class="v rv" style="--d:240ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="52"
+  height="52"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <circle cx="9" cy="7" r="4" />
+</svg><h3>팀이 기다리지 않게</h3><p>작업과 판단 근거를 매일 기록해 공유하고, 가짜 생성기 같은 도구로 팀원이 저를 기다리지 않고 일할 수 있게 만듭니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.idx{padding:120px 0 90px}
+.idx h2{font-size:clamp(32px,4.6vw,60px);font-weight:500;letter-spacing:-.03em;line-height:1.08;margin:18px 0 48px}
+.prow{display:grid;grid-template-columns:70px minmax(0,1fr) minmax(0,1.6fr) 240px 40px;align-items:center;gap:20px;padding:30px 0;border-top:1px solid var(--line);transition:padding .3s,background .3s}
+.prow:last-child{border-bottom:1px solid var(--line)}
+.prow:hover{padding-left:14px;background:var(--soft)}
+.prow .no{color:var(--mut);font-size:15px}
+.prow .pn{font-size:28px;font-weight:500;letter-spacing:-.02em}
+.prow .pt{color:var(--mut);font-size:16px}
+.prow .pk{font-size:26px;font-weight:500;letter-spacing:-.02em}
+.prow .pk small{display:block;font-size:13px;color:var(--mut);font-weight:400;letter-spacing:0}
+.prow .go{transition:transform .3s} .prow:hover .go{transform:translate(4px,-4px)}
+@media(max-width:860px){.prow{grid-template-columns:44px minmax(0,1fr) 30px}.prow .pt,.prow .pk{display:none}}
+</style>
+<section class="idx" id="projects"><div class="wrap">
+  <div class="eb rv">Projects</div>
+  <h2 class="rv" style="--d:100ms">네 개의 프로젝트, 하나의 원칙.</h2>
+  <a class="prow rv" href="#just-make-it" style="--d:0ms"><span class="no">01</span><span class="pn">Just-Make-It</span><span class="pt">사장님이 문구 몇 줄만 쓰면, AI가 가게 광고 이미지를 만들어 주는 서비스</span><span class="pk">$3/일 <small>하루 OpenAI 비용 상한</small></span><span class="go"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg></span></a><a class="prow rv" href="#bidfit" style="--d:80ms"><span class="no">02</span><span class="pn">입찰메이트</span><span class="pt">공공입찰 제안요청서 100여 건 속에서, 컨설턴트가 찾는 답을 근거와 함께 찾아 주는 AI</span><span class="pk">0.964 <small>최종 recall@5 (정답셋 111건)</small></span><span class="go"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg></span></a><a class="prow rv" href="#health-eat" style="--d:160ms"><span class="no">03</span><span class="pn">헬스잇</span><span class="pt">사진 한 장에서 여러 알약의 이름과 위치를 한 번에 찾아내는 AI</span><span class="pk">0.990 <small>YOLO11s mAP</small></span><span class="go"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg></span></a><a class="prow rv" href="#cleanbot" style="--d:240ms"><span class="no">04</span><span class="pn">AI 클린봇</span><span class="pt">같은 댓글도 사람마다 다르게 불쾌하다는 점을 반영한, 개인 맞춤 악성 댓글 필터</span><span class="pk">11종 <small>혐오표현 카테고리</small></span><span class="go"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg></span></a>
+</div></section>
+
+<style>
+.proj{padding:120px 0;border-top:1px solid var(--line)}
+.proj.dark{border-top:0}
+.ph h2{font-size:clamp(44px,7vw,96px);font-weight:500;letter-spacing:-.04em;line-height:1;margin:16px 0 0}
+.ph .topic{font-size:clamp(20px,2vw,28px);letter-spacing:-.015em;line-height:1.35;margin:22px 0 0;max-width:900px}
+.intro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:44px;margin-top:64px}
+@media(max-width:960px){.intro{grid-template-columns:1fr}}
+h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margin:0 0 12px}
+.intro p{margin:0;color:var(--mut);font-size:16.5px}
+.intro .goal{color:var(--ink);font-size:19px;line-height:1.5}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{font-size:13.5px;padding:5px 12px;border:1px solid var(--line);border-radius:30px;color:var(--mut)}
+.gl{background:var(--soft);border-radius:18px;padding:24px}
+.gl ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.gl li{font-size:15px;color:var(--mut);line-height:1.5}
+.gl li b{display:block;color:var(--ink);font-weight:500;font-size:15.5px}
+.sh{margin-top:88px;margin-bottom:24px;font-size:22px}
+.flow{display:flex;align-items:stretch;gap:0}
+.node{flex:1;border:1px solid var(--line);border-radius:18px;padding:22px 18px;display:flex;flex-direction:column;gap:8px;background:var(--bg);transition:transform .3s,box-shadow .3s}
+.node:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.08)}
+.node b{font-weight:500;font-size:17px;margin-top:6px}
+.node span{font-size:14px;color:var(--mut);line-height:1.45}
+.node.hl{background:var(--ink);color:var(--bg);border-color:var(--ink)} .node.hl span{color:#b8b8b8}
+.dark .node{background:#232323} .dark .node.hl{background:#fff;color:#111;border-color:#fff} .dark .node.hl span{color:#666}
+.arrow{width:36px;display:flex;align-items:center;justify-content:center;color:var(--mut)}
+@media(max-width:860px){.flow{flex-direction:column}.arrow{width:auto;height:30px;transform:rotate(90deg)}.arrow.in{transform:rotate(90deg)}}
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+@media(max-width:860px){.pgrid{grid-template-columns:1fr}}
+.pc{border:1px solid var(--line);border-radius:20px;padding:30px;transition:border-color .3s,transform .3s}
+.pc:hover{border-color:var(--ink);transform:translateY(-3px)}
+.dark .pc:hover{border-color:#fff}
+.pci svg{width:40px;height:40px;stroke-width:1.4}
+.pc h4{font-size:22px;font-weight:500;letter-spacing:-.015em;line-height:1.35;margin:18px 0 18px}
+.pc dl{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px 12px;margin:0;font-size:15.5px}
+.pc dt{color:var(--mut);font-weight:500} .pc dd{margin:0;color:var(--mut)}
+.pc dd.res{color:var(--ink);font-weight:500}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;border-top:1px solid var(--line);padding-top:28px}
+@media(max-width:860px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px;margin-top:56px}
+@media(max-width:860px){.charts{grid-template-columns:1fr}}
+.chart h4{font-size:17px;font-weight:500;margin:0 0 14px}
+.br{display:grid;grid-template-columns:150px minmax(0,1fr) 64px;align-items:center;gap:14px;margin:14px 0;font-size:15px;color:var(--mut)}
+.br b{text-align:right;font-weight:500;color:var(--ink);font-size:20px;letter-spacing:-.02em}
+.bt{height:8px;border-radius:6px;background:var(--line);overflow:hidden}
+.bt i{display:block;height:100%;width:0;border-radius:6px;background:#a9a9a9;transition:width 1.4s cubic-bezier(.2,.7,.2,1) .2s}
+.bt i.k{background:var(--ink)}
+.chart.in .bt i{width:var(--w)}
+@media (prefers-reduced-motion:reduce){.bt i{width:var(--w)}}
+.extra{display:flex;gap:14px;align-items:flex-start;margin:48px 0 0;padding:24px;border-radius:18px;background:var(--soft);color:var(--mut);font-size:16px}
+</style>
+
+<section id="just-make-it" class="proj">
+  <div class="wrap">
+    <div class="ph rv"><span class="eb">01 · 모델 서빙</span><h2>Just-Make-It</h2><p class="topic">사장님이 문구 몇 줄만 쓰면, AI가 가게 광고 이미지를 만들어 주는 서비스</p></div>
+    <div class="intro">
+      <div class="col rv"><h3><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" />
+</svg>개요</h3><p>디자이너를 따로 쓰기 어려운 소상공인을 위한 광고 이미지 생성 서비스입니다. 사용자가 가게 이름과 홍보 문구를 넣으면 이미지 생성 모델이 광고 이미지를 만들고 문구를 다듬어 줍니다. 저는 이 모델들을 웹에서 쓸 수 있게 연결하는 서빙 서버를 맡았습니다.</p><div class="chips"><span class="chip">2026.10.19 – 11.12</span><span class="chip">팀 4인</span><span class="chip">Python · FastAPI · asyncio</span><span class="chip">OpenAI API · FLUX.2 · Ollama</span><span class="chip">SQLite · Docker · pytest</span></div></div>
+      <div class="col rv" style="--d:120ms"><h3><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <circle cx="12" cy="12" r="6" />
+  <circle cx="12" cy="12" r="2" />
+</svg>팀의 목표</h3><p class="goal">비용이 거의 들지 않는 선에서, 여러 사람이 동시에 써도 멈추지 않는 광고 생성 서비스를 릴리스하기</p><h3 style="margin-top:28px"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" />
+</svg>내 역할</h3><p>모델 서빙 담당 — 서빙 서버 설계·구현, 테스트, 배포 문제 해결</p></div>
+      <aside class="gl rv" style="--d:240ms"><h3><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+  <path d="M9 18h6" />
+  <path d="M10 22h4" />
+</svg>처음 보는 분을 위한 용어</h3><ul><li><b>서빙</b>학습된 AI 모델을 사람들이 웹이나 앱에서 바로 쓸 수 있게 연결해 주는 일</li><li><b>작업 큐</b>요청을 줄 세워 한 번에 하나씩 처리하는 대기열</li><li><b>대체 모델</b>기본 모델이 오래 걸리면 대신 응답하는 예비 모델</li></ul></aside>
+    </div>
+    <h3 class="sh rv"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" />
+  <circle cx="18" cy="19" r="3" />
+  <circle cx="6" cy="5" r="3" />
+</svg>요청 한 건이 지나가는 길</h3>
+    <div class="flow"><div class="node rv" style="--d:0ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" />
+</svg><b>사용자 요청</b><span>문구 입력 → 생성 요청</span></div><div class="arrow rv" style="--d:60ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node rv" style="--d:120ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" />
+</svg><b>입력 확인</b><span>형식 검증 · 사용자별 하루 한도</span></div><div class="arrow rv" style="--d:180ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node rv hl" style="--d:240ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <line x1="10" x2="14" y1="2" y2="2" />
+  <line x1="12" x2="15" y1="14" y2="11" />
+  <circle cx="12" cy="14" r="8" />
+</svg><b>마감 시각 부여</b><span>생성 90초 · 문구 60초 안에 끝내기</span></div><div class="arrow rv" style="--d:300ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node rv hl" style="--d:360ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" />
+</svg><b>작업 큐</b><span>GPU 1장 → 한 번에 1건씩</span></div><div class="arrow rv" style="--d:420ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node rv" style="--d:480ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 20v2" />
+  <path d="M12 2v2" />
+  <path d="M17 20v2" />
+  <path d="M17 2v2" />
+  <path d="M2 12h2" />
+  <path d="M2 17h2" />
+  <path d="M2 7h2" />
+  <path d="M20 12h2" />
+  <path d="M20 17h2" />
+  <path d="M20 7h2" />
+  <path d="M7 20v2" />
+  <path d="M7 2v2" />
+  <rect x="4" y="4" width="16" height="16" rx="2" />
+  <rect x="8" y="8" width="8" height="8" rx="1" />
+</svg><b>로컬 모델 / 대체 모델</b><span>30초 넘게 기다리면 OpenAI로</span></div></div>
+    <h3 class="sh rv"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
+</svg>부딪힌 문제와 해결</h3>
+    <div class="pgrid"><article class="pc rv" style="--d:0ms">
+          <div class="pci"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13.744 17.736a6 6 0 1 1-7.48-7.48" />
+  <path d="M15 6h1v4" />
+  <path d="m6.134 14.768.866-.5 2 3.464" />
+  <circle cx="16" cy="8" r="6" />
+</svg></div>
+          <h4>적은 자원으로 여러 사람을 받아야 했습니다</h4>
+          <dl><dt>문제</dt><dd>GPU 1장과 크레딧 30달러로 여러 사용자의 이미지 생성 요청을 처리해야 했습니다.</dd><dt>해결</dt><dd>요청을 줄 세우는 작업 큐를 만들고, 30초 넘게 기다리면 대체 모델로 넘겼습니다. 유료 호출이 늘지 않도록 하루 비용 상한과 사용자별 한도를 함께 두었습니다.</dd><dt>결과</dt><dd class="res">하루 OpenAI 비용 $3 이내</dd></dl>
+        </article><article class="pc rv" style="--d:120ms">
+          <div class="pci"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <line x1="10" x2="14" y1="2" y2="2" />
+  <line x1="12" x2="15" y1="14" y2="11" />
+  <circle cx="12" cy="14" r="8" />
+</svg></div>
+          <h4>이미 포기한 요청도 끝까지 돌고 있었습니다</h4>
+          <dl><dt>문제</dt><dd>화면은 120초가 지나면 연결을 끊는데, 서버는 그 요청을 계속 처리하며 GPU와 비용을 쓰고 있었습니다.</dd><dt>해결</dt><dd>요청마다 마감 시각을 정해 모델을 부르기 직전까지 전달하고, 시간이 다 된 요청은 실행하지 않게 했습니다.</dd><dt>결과</dt><dd class="res">포기된 요청의 낭비 중단</dd></dl>
+        </article><article class="pc rv" style="--d:0ms">
+          <div class="pci"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 20v-9" />
+  <path d="M14 7a4 4 0 0 1 4 4v3a6 6 0 0 1-12 0v-3a4 4 0 0 1 4-4z" />
+  <path d="M14.12 3.88 16 2" />
+  <path d="M21 21a4 4 0 0 0-3.81-4" />
+  <path d="M21 5a4 4 0 0 1-3.55 3.97" />
+  <path d="M22 13h-4" />
+  <path d="M3 21a4 4 0 0 1 3.81-4" />
+  <path d="M3 5a4 4 0 0 0 3.55 3.97" />
+  <path d="M6 13H2" />
+  <path d="m8 2 1.88 1.88" />
+  <path d="M9 7.13V6a3 3 0 1 1 6 0v1.13" />
+</svg></div>
+          <h4>배포하자 무료 요청이 조용히 유료로 새고 있었습니다</h4>
+          <dl><dt>문제</dt><dd>서버에 라이브러리 하나가 빠져 로컬 모델이 실행되지 않았고, 오류 없이 모든 요청이 유료 모델로 넘어가고 있었습니다.</dd><dt>해결</dt><dd>원인을 찾아 고치고, 대체 모델로 넘어갈 때마다 기록이 남도록 바꿨습니다.</dd><dt>결과</dt><dd class="res">기본 생성 비용 0원</dd></dl>
+        </article><article class="pc rv" style="--d:120ms">
+          <div class="pci"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" />
+  <path d="M6.453 15h11.094" />
+  <path d="M8.5 2h7" />
+</svg></div>
+          <h4>모델이 없으면 팀원이 테스트를 못 했습니다</h4>
+          <dl><dt>문제</dt><dd>GPU나 API 키가 없는 팀원은 서버 기능을 확인할 수 없어 서로 기다려야 했습니다.</dd><dt>해결</dt><dd>실제 모델 대신 정해진 결과를 돌려주는 가짜 생성기를 만들고, 그 위에 테스트를 쌓았습니다.</dd><dt>결과</dt><dd class="res">테스트 약 215개 · 누구나 로컬 검증</dd></dl>
+        </article></div>
+    <h3 class="sh rv"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+  <path d="M18 17V9" />
+  <path d="M13 17V5" />
+  <path d="M8 17v-3" />
+</svg>결과</h3>
+    <div class="stats"><div class="stat rv"><div class="n">$<span class="cnt" data-to="3">3</span>/일</div><div class="l">하루 OpenAI 비용 상한</div></div><div class="stat rv"><div class="n"><span class="cnt" data-to="0">0</span>원</div><div class="l">기본 생성 비용</div></div><div class="stat rv"><div class="n"><span class="cnt" data-to="20">20</span>개</div><div class="l">직접 구현한 서빙 엔드포인트</div></div><div class="stat rv"><div class="n"><span class="cnt" data-to="215">215</span>개</div><div class="l">작성한 테스트</div></div></div>
+    
+    <p class="extra rv"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg><span>글자 표현 방식 8종을 같은 조건으로 비교하는 실험에서, 조건이 한쪽에 유리하게 짜여 있던 문제를 찾아 다시 실험했고 그 결과로 ‘AI로 꾸미기’ 기능을 만들었습니다. 2026년 11월 12일 서비스를 예정대로 릴리스했습니다.</span></p>
+  </div>
+</section>
+<section id="bidfit" class="proj dark">
+  <div class="wrap">
+    <div class="ph rv"><span class="eb">02 · 검색 증강 생성(RAG)</span><h2>입찰메이트</h2><p class="topic">공공입찰 제안요청서 100여 건 속에서, 컨설턴트가 찾는 답을 근거와 함께 찾아 주는 AI</p></div>
+    <div class="intro">
+      <div class="col rv"><h3><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" />
+</svg>개요</h3><p>공공입찰 컨설턴트는 수십 쪽짜리 제안요청서(RFP)를 읽고 조건과 위험을 정리해야 합니다. 입찰메이트는 질문을 하면 관련 문서 조각을 찾아 근거를 붙여 답해 줍니다. 저는 문서 전처리부터 검색, 평가, 서빙 데모까지 파이프라인 전 구간을 맡았습니다.</p><div class="chips"><span class="chip">2026.08.25 – 09.10</span><span class="chip">팀 4인</span><span class="chip">LangChain · FAISS · BM25</span><span class="chip">KURE-v1 임베딩</span><span class="chip">FastAPI · Docker</span></div></div>
+      <div class="col rv" style="--d:120ms"><h3><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <circle cx="12" cy="12" r="6" />
+  <circle cx="12" cy="12" r="2" />
+</svg>팀의 목표</h3><p class="goal">컨설턴트의 실제 업무 흐름(탐색 → 조건 확인 → 위험 검토 → 문서 비교 → 브리프 작성)을 돕는 믿을 수 있는 문서 검색 AI 만들기</p><h3 style="margin-top:28px"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" />
+</svg>내 역할</h3><p>파이프라인 전 구간 — 전처리, 검색 실험, 평가 기준 설계, 서빙 데모</p></div>
+      <aside class="gl rv" style="--d:240ms"><h3><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+  <path d="M9 18h6" />
+  <path d="M10 22h4" />
+</svg>처음 보는 분을 위한 용어</h3><ul><li><b>RAG</b>질문과 관련된 문서를 먼저 찾아서 AI에게 함께 주고, 그 근거로 답하게 하는 방식</li><li><b>recall@5</b>찾아 온 상위 5개 안에 정답이 들어 있는 비율</li><li><b>청킹</b>긴 문서를 검색하기 좋은 크기의 조각으로 나누는 일</li></ul></aside>
+    </div>
+    <h3 class="sh rv"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" />
+  <circle cx="18" cy="19" r="3" />
+  <circle cx="6" cy="5" r="3" />
+</svg>질문 하나가 답이 되기까지</h3>
+    <div class="flow"><div class="node rv" style="--d:0ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><b>RFP 문서</b><span>HWP · PDF 약 100건</span></div><div class="arrow rv" style="--d:60ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node rv" style="--d:120ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
+</svg><b>전처리</b><span>표 추출 오류 해결 · 중복 정리</span></div><div class="arrow rv" style="--d:180ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node rv hl" style="--d:240ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" />
+</svg><b>조각 나누기</b><span>작게 찾고, 넓게 읽기</span></div><div class="arrow rv" style="--d:300ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node rv hl" style="--d:360ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" />
+</svg><b>하이브리드 검색</b><span>단어 일치 + 의미 유사도</span></div><div class="arrow rv" style="--d:420ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node rv" style="--d:480ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" />
+</svg><b>답변 생성</b><span>근거 인용 · 모르면 모른다고</span></div></div>
+    <h3 class="sh rv"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
+</svg>부딪힌 문제와 해결</h3>
+    <div class="pgrid"><article class="pc rv" style="--d:0ms">
+          <div class="pci"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
+  <circle cx="12" cy="12" r="3" />
+</svg></div>
+          <h4>97%라는 점수가 사실이 아니었습니다</h4>
+          <dl><dt>문제</dt><dd>문서 단위로 보면 정답 문서를 97% 찾았지만, 실제로 답이 들어 있는 조각을 찾는 비율은 61%였습니다.</dd><dt>해결</dt><dd>조각 단위 지표를 새로 추가하고 순위를 추적해, 표지·개요 조각이 상위를 차지하는 원인을 찾았습니다.</dd><dt>결과</dt><dd class="res">실제로 필요한 조각 기준으로 성능 판단</dd></dl>
+        </article><article class="pc rv" style="--d:120ms">
+          <div class="pci"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3v18" />
+  <path d="m19 8 3 8a5 5 0 0 1-6 0zV7" />
+  <path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" />
+  <path d="m5 8 3 8a5 5 0 0 1-6 0zV7" />
+  <path d="M7 21h10" />
+</svg></div>
+          <h4>채점 기준부터 틀려 있었습니다</h4>
+          <dl><dt>문제</dt><dd>채점 코드와 정답셋에 오류가 있어 어떤 실험을 해도 결론을 믿을 수 없었습니다.</dd><dt>해결</dt><dd>금액 쉼표·날짜 표기 같은 채점 오류 5종과 정답셋 오류를 먼저 고쳤습니다.</dd><dt>결과</dt><dd class="res">비교 실험의 기준 확보</dd></dl>
+        </article><article class="pc rv" style="--d:0ms">
+          <div class="pci"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg></div>
+          <h4>문서를 읽는 단계부터 깨져 있었습니다</h4>
+          <dl><dt>문제</dt><dd>HWP 표가 빈칸으로 추출되고, 실행할 때마다 결과가 달라졌으며, PDF는 표와 본문이 중복됐습니다.</dd><dt>해결</dt><dd>표 추출 오류와 결과가 흔들리는 문제를 해결하고, PDF 표 834개를 전수 검사해 중복을 정리했습니다.</dd><dt>결과</dt><dd class="res">같은 입력에 늘 같은 결과</dd></dl>
+        </article><article class="pc rv" style="--d:120ms">
+          <div class="pci"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <circle cx="12" cy="12" r="6" />
+  <circle cx="12" cy="12" r="2" />
+</svg></div>
+          <h4>좋다는 기법이 많아 고르기 어려웠습니다</h4>
+          <dl><dt>문제</dt><dd>임베딩·검색·청킹·리랭커 후보가 많아 무엇을 써야 할지 근거가 필요했습니다.</dd><dt>해결</dt><dd>조합마다 같은 조건으로 측정해, 효과가 있는 것만 채택하고 리랭커 2종과 유료 임베딩은 기각했습니다.</dd><dt>결과</dt><dd class="res">팀 기준선 대비 recall@5 +0.135</dd></dl>
+        </article></div>
+    <h3 class="sh rv"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+  <path d="M18 17V9" />
+  <path d="M13 17V5" />
+  <path d="M8 17v-3" />
+</svg>결과</h3>
+    <div class="stats"><div class="stat rv"><div class="n"><span class="cnt" data-to="0.964">0.964</span></div><div class="l">최종 recall@5 (정답셋 111건)</div></div><div class="stat rv"><div class="n"><span class="cnt" data-to="0.911">0.911</span></div><div class="l">MRR</div></div><div class="stat rv"><div class="n"><span class="cnt" data-to="0.935">0.935</span></div><div class="l">근거 인용률</div></div><div class="stat rv"><div class="n"><span class="cnt" data-to="0.946">0.946</span></div><div class="l">모를 때 답을 피하는 판단 일치율</div></div></div>
+    <div class="charts"><div class="chart rv"><h4>같은 recall@5, 다른 기준</h4><div class="br"><span>문서 단위</span><div class="bt"><i class="" style="--w:97.2%"></i></div><b>0.972</b></div><div class="br"><span>정답 조각 단위</span><div class="bt"><i class="k" style="--w:61.1%"></i></div><b>0.611</b></div></div><div class="chart rv"><h4>팀 기준선과 같은 조건 비교 (54문항)</h4><div class="br"><span>팀 기준선</span><div class="bt"><i class="" style="--w:84.6%"></i></div><b>0.846</b></div><div class="br"><span>내 파이프라인</span><div class="bt"><i class="k" style="--w:98.1%"></i></div><b>0.981</b></div></div></div>
+    <p class="extra rv"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg><span>맥락을 넓히면 엉뚱한 숫자를 섞어 답할 거라는 가설도 직접 측정했습니다. 맥락은 2.4배 늘었지만 답변 근거성은 오히려 90.5%에서 94.7%로 올랐습니다.</span></p>
+  </div>
+</section>
+<section id="health-eat" class="proj">
+  <div class="wrap">
+    <div class="ph rv"><span class="eb">03 · 객체 탐지</span><h2>헬스잇</h2><p class="topic">사진 한 장에서 여러 알약의 이름과 위치를 한 번에 찾아내는 AI</p></div>
+    <div class="intro">
+      <div class="col rv"><h3><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" />
+</svg>개요</h3><p>여러 알약을 한꺼번에 찍은 사진에서 각 알약이 무엇인지, 어디에 있는지를 찾아내는 모델입니다. 복약 기록을 쉽게 남기는 헬스케어 서비스를 목표로 했습니다. 저는 데이터 정제와 합성, 모델 학습과 오차 분석을 맡았습니다.</p><div class="chips"><span class="chip">2026.06.29 – 07.14</span><span class="chip">팀 5인</span><span class="chip">PyTorch · Ultralytics YOLO11</span><span class="chip">SAM · OpenCV</span></div></div>
+      <div class="col rv" style="--d:120ms"><h3><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <circle cx="12" cy="12" r="6" />
+  <circle cx="12" cy="12" r="2" />
+</svg>팀의 목표</h3><p class="goal">사진 한 장 속 최대 4개 알약의 품목과 위치를 정확하게 찾아내는 모델 만들기</p><h3 style="margin-top:28px"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" />
+</svg>내 역할</h3><p>데이터 정제·합성 파이프라인, 모델 학습·오차 분석</p></div>
+      <aside class="gl rv" style="--d:240ms"><h3><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+  <path d="M9 18h6" />
+  <path d="M10 22h4" />
+</svg>처음 보는 분을 위한 용어</h3><ul><li><b>객체 탐지</b>사진 속 물체가 무엇인지와 위치(박스)를 함께 찾는 기술</li><li><b>mAP</b>탐지 정확도를 0~1로 나타낸 대표 지표</li><li><b>합성 데이터</b>실제 사진이 부족할 때 컴퓨터로 만들어 낸 학습용 이미지</li></ul></aside>
+    </div>
+    <h3 class="sh rv"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" />
+  <circle cx="18" cy="19" r="3" />
+  <circle cx="6" cy="5" r="3" />
+</svg>데이터가 모델이 되기까지</h3>
+    <div class="flow"><div class="node rv" style="--d:0ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <ellipse cx="12" cy="5" rx="9" ry="3" />
+  <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+  <path d="M3 12a9 3 0 0 0 18 0" />
+</svg><b>흩어진 라벨</b><span>알약마다 따로 저장된 정답 파일</span></div><div class="arrow rv" style="--d:60ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node rv hl" style="--d:120ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <path d="m16 9-5.5 5.5L8 12" />
+</svg><b>전수 검사</b><span>5,800여 장을 눈으로 확인</span></div><div class="arrow rv" style="--d:180ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node rv" style="--d:240ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+  <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+  <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+  <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+</svg><b>알약 오려내기</b><span>SAM으로 700여 개 추출</span></div><div class="arrow rv" style="--d:300ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node rv hl" style="--d:360ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+  <circle cx="9" cy="9" r="2" />
+  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+</svg><b>합성 이미지</b><span>조명·그림자 효과 · 약 3,000장</span></div><div class="arrow rv" style="--d:420ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node rv" style="--d:480ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <circle cx="12" cy="12" r="6" />
+  <circle cx="12" cy="12" r="2" />
+</svg><b>모델 학습</b><span>부족한 알약 위주로 균형 맞추기</span></div></div>
+    <h3 class="sh rv"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
+</svg>부딪힌 문제와 해결</h3>
+    <div class="pgrid"><article class="pc rv" style="--d:0ms">
+          <div class="pci"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+  <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+  <path d="M4 22h16" />
+  <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+  <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" />
+</svg></div>
+          <h4>대회 점수가 실제 실력을 말해 주지 않았습니다</h4>
+          <dl><dt>문제</dt><dd>배운 58종만 찾은 제출이 118종을 다 찾은 제출보다 점수가 높았습니다.</dd><dt>해결</dt><dd>채점 방식을 직접 분석해 틀린 박스를 감점하지 않는 결함을 찾았습니다.</dd><dt>결과</dt><dd class="res">대회 점수 대신 실제 사진으로 판단</dd></dl>
+        </article><article class="pc rv" style="--d:120ms">
+          <div class="pci"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" />
+  <path d="M12 9v4" />
+  <path d="M12 17h.01" />
+</svg></div>
+          <h4>정답 라벨부터 틀려 있었습니다</h4>
+          <dl><dt>문제</dt><dd>알약마다 정답 파일이 흩어져 있었고, 위치가 틀린 라벨이 섞여 있었습니다.</dd><dt>해결</dt><dd>라벨을 하나로 통합하고, 5,800여 장을 박스를 그려 전수 확인했습니다.</dd><dt>결과</dt><dd class="res">라벨 오류 약 350장 제거</dd></dl>
+        </article><article class="pc rv" style="--d:0ms">
+          <div class="pci"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+  <circle cx="9" cy="9" r="2" />
+  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+</svg></div>
+          <h4>합성 데이터가 오히려 독이 됐습니다</h4>
+          <dl><dt>문제</dt><dd>합성 이미지만으로 학습하자 경계면에 과적합되고 불균형이 심해졌습니다.</dd><dt>해결</dt><dd>많은 알약은 빼고 부족한 알약 위주로 배치하는 데이터셋 빌더를 만들었습니다.</dd><dt>결과</dt><dd class="res">희소 클래스 중심으로 재구성</dd></dl>
+        </article><article class="pc rv" style="--d:120ms">
+          <div class="pci"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" />
+</svg></div>
+          <h4>설명되지 않는 점수 변화를 추적했습니다</h4>
+          <dl><dt>문제</dt><dd>설정을 거의 바꾸지 않았는데 정확도가 0.990에서 0.985로 흔들렸습니다.</dd><dt>해결</dt><dd>예측 박스와 정답 박스를 픽셀 단위로 비교했습니다. 품목 분류는 100% 일치했습니다.</dd><dt>결과</dt><dd class="res">라벨 경계 1~2픽셀 차이로 규명</dd></dl>
+        </article></div>
+    <h3 class="sh rv"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+  <path d="M18 17V9" />
+  <path d="M13 17V5" />
+  <path d="M8 17v-3" />
+</svg>결과</h3>
+    <div class="stats"><div class="stat rv"><div class="n"><span class="cnt" data-to="0.990">0.990</span></div><div class="l">YOLO11s mAP</div></div><div class="stat rv"><div class="n"><span class="cnt" data-to="350">350</span>장</div><div class="l">찾아 제거한 라벨 오류</div></div><div class="stat rv"><div class="n"><span class="cnt" data-to="3000">3000</span>장</div><div class="l">직접 만든 합성 이미지</div></div><div class="stat rv"><div class="n"><span class="cnt" data-to="700">700</span>개</div><div class="l">SAM으로 오려낸 알약</div></div></div>
+    
+    
+  </div>
+</section>
+<section id="cleanbot" class="proj dark">
+  <div class="wrap">
+    <div class="ph rv"><span class="eb">04 · 자연어 처리 · 졸업 논문</span><h2>AI 클린봇</h2><p class="topic">같은 댓글도 사람마다 다르게 불쾌하다는 점을 반영한, 개인 맞춤 악성 댓글 필터</p></div>
+    <div class="intro">
+      <div class="col rv"><h3><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" />
+</svg>개요</h3><p>기존 클린봇은 정해진 단어만 걸러서, 사람마다 불쾌하게 느끼는 정도가 다르다는 점을 반영하지 못했습니다. 이 연구는 사용자의 반응으로 개인별 민감도를 재고, 그에 맞춰 댓글을 걸러 줍니다. 저는 혐오표현을 찾아내는 모델을 맡았습니다.</p><div class="chips"><span class="chip">2025 · 한양대학교 ERICA 캡스톤</span><span class="chip">팀 3인</span><span class="chip">KcELECTRA</span><span class="chip">Selectstar 혐오표현 데이터셋</span></div></div>
+      <div class="col rv" style="--d:120ms"><h3><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <circle cx="12" cy="12" r="6" />
+  <circle cx="12" cy="12" r="2" />
+</svg>팀의 목표</h3><p class="goal">키워드가 아니라 사람에 맞춰 걸러 주는 댓글 필터를 만들고, 논문으로 검증받기</p><h3 style="margin-top:28px"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" />
+</svg>내 역할</h3><p>혐오표현 탐지 모델 — 카테고리 11종 · 심각도 4단계 분류</p></div>
+      <aside class="gl rv" style="--d:240ms"><h3><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+  <path d="M9 18h6" />
+  <path d="M10 22h4" />
+</svg>처음 보는 분을 위한 용어</h3><ul><li><b>혐오표현 탐지</b>문장이 혐오표현인지, 얼마나 심한지 판단하는 분류</li><li><b>AUROC</b>모델이 두 부류를 얼마나 잘 구분하는지 0.5~1로 나타낸 지표</li></ul></aside>
+    </div>
+    <h3 class="sh rv"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" />
+  <circle cx="18" cy="19" r="3" />
+  <circle cx="6" cy="5" r="3" />
+</svg>댓글이 걸러지기까지</h3>
+    <div class="flow"><div class="node rv" style="--d:0ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" />
+</svg><b>댓글 수집</b><span>웹페이지 댓글을 문장 단위로</span></div><div class="arrow rv" style="--d:60ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node rv hl" style="--d:120ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z" />
+</svg><b>혐오표현 탐지 (내 담당)</b><span>11종 분류 · 4단계 심각도</span></div><div class="arrow rv" style="--d:180ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node rv" style="--d:240ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" />
+</svg><b>개인 민감도</b><span>시선·표정 반응 (팀원 담당)</span></div><div class="arrow rv" style="--d:300ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node rv" style="--d:360ms"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
+  <circle cx="12" cy="12" r="3" />
+</svg><b>맞춤 필터링</b><span>가리기 · 순화 문구로 바꾸기</span></div></div>
+    <h3 class="sh rv"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
+</svg>부딪힌 문제와 해결</h3>
+    <div class="pgrid"><article class="pc rv" style="--d:0ms">
+          <div class="pci"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+  <path d="M9 18h6" />
+  <path d="M10 22h4" />
+</svg></div>
+          <h4>키워드 필터는 사람을 보지 못했습니다</h4>
+          <dl><dt>문제</dt><dd>같은 표현도 사람마다 불쾌한 정도가 다른데, 기존 필터는 단어 목록만 봤습니다.</dd><dt>해결</dt><dd>혐오표현의 종류와 심각도를 함께 분류하고, 개인 민감도에 따라 걸러지는 단계가 달라지게 했습니다.</dd><dt>결과</dt><dd class="res">ASK 2025 NIA 원장상</dd></dl>
+        </article><article class="pc rv" style="--d:120ms">
+          <div class="pci"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3v18" />
+  <path d="m19 8 3 8a5 5 0 0 1-6 0zV7" />
+  <path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" />
+  <path d="m5 8 3 8a5 5 0 0 1-6 0zV7" />
+  <path d="M7 21h10" />
+</svg></div>
+          <h4>수상 후, 숫자로 다시 검증했습니다</h4>
+          <dl><dt>문제</dt><dd>논문에는 정량 지표가 부족했습니다. 실제 댓글에서도 잘 작동하는지 확인이 필요했습니다.</dd><dt>해결</dt><dd>학습에 쓰지 않은 실제 댓글로 재평가해, 정상 문장이 없어 평범한 댓글도 혐오로 분류하던 결함을 찾고 재학습했습니다.</dd><dt>결과</dt><dd class="res">공개 모델과 동급 AUROC 0.858</dd></dl>
+        </article></div>
+    <h3 class="sh rv"><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+  <path d="M18 17V9" />
+  <path d="M13 17V5" />
+  <path d="M8 17v-3" />
+</svg>결과</h3>
+    <div class="stats"><div class="stat rv"><div class="n"><span class="cnt" data-to="11">11</span>종</div><div class="l">혐오표현 카테고리</div></div><div class="stat rv"><div class="n"><span class="cnt" data-to="4">4</span>단계</div><div class="l">심각도</div></div><div class="stat rv"><div class="n"><span class="cnt" data-to="0.858">0.858</span></div><div class="l">재학습 후 AUROC</div></div></div>
+    <div class="charts"><div class="chart rv"><h4>실제 댓글 기준 AUROC</h4><div class="br"><span>공개 모델 kor_unsmile</span><div class="bt"><i class="" style="--w:84.4%"></i></div><b>0.844</b></div><div class="br"><span>재학습 모델</span><div class="bt"><i class="k" style="--w:85.8%"></i></div><b>0.858</b></div></div></div>
+    
+  </div>
+</section>
+
+<style>
+.contact{position:relative;overflow:hidden;padding:140px 0 80px;border-top:1px solid var(--line)}
+.contact h2{font-size:clamp(40px,6.4vw,88px);font-weight:500;letter-spacing:-.04em;line-height:1.04;margin:18px 0 0}
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:64px}
+@media(max-width:860px){.cgrid{grid-template-columns:1fr}}
+.cgrid div{border-top:1px solid var(--line);padding-top:22px;display:flex;flex-direction:column;gap:8px}
+.cgrid b{font-size:22px;font-weight:500;letter-spacing:-.01em;overflow-wrap:anywhere}
+.cgrid span{display:flex;align-items:center;gap:8px;color:var(--mut);font-size:15px}
+.foot{margin-top:80px;font-size:14px;color:var(--mut)}
+</style>
+<section class="contact" id="contact">
+  <div class="streaks"><i></i><i></i><i></i></div>
+  <div class="wrap" style="position:relative;z-index:1">
+    <div class="eb rv">Contact</div>
+    <h2 class="rv" style="--d:100ms">함께 끝까지<br>돌아가게 만들겠습니다.</h2>
+    <div class="cgrid">
+      <div class="rv"><span><svg aria-hidden="true" width="18" height="18" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>GitHub</title><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> GitHub</span><b><a href="https://github.com/acaaii">github.com/acaaii</a></b></div>
+      <div class="rv" style="--d:100ms"><span><svg aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+  <rect x="2" y="4" width="20" height="16" rx="2" />
+</svg> Email</span><b><a href="mailto:everbeeeeen@gmail.com">everbeeeeen@gmail.com</a></b></div>
+    </div>
+    <p class="foot rv">한양대학교(ERICA) 전자공학부 2027.02 졸업예정 · 코드잇 스프린트 AI 엔지니어 12기 · 정보처리기사 · 빅데이터분석기사 · ADsP · SQLD</p>
+  </div>
+</section>
+
+<script>
+{
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fmt = (to, x) => {
+    const dec = (to.split('.')[1] || '').length;
+    const n = x.toFixed(dec);
+    return dec ? n : Number(n).toLocaleString('ko-KR');
+  };
+  const count = el => {
+    const to = el.dataset.to, end = parseFloat(to);
+    if (reduce || !isFinite(end)) { el.textContent = fmt(to, end); return; }
+    const t0 = performance.now(), dur = 1300;
+    const step = t => {
+      const p = Math.min(1, (t - t0) / dur), e = 1 - (1 - p) ** 3;
+      el.textContent = fmt(to, end * e);
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+  const io = new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) {
+      e.target.classList.add('in');
+      e.target.querySelectorAll('.cnt').forEach(count);
+      io.unobserve(e.target);
+    }
+  }, { threshold: .15, rootMargin: '0px 0px -6% 0px' });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+  const nav = document.getElementById('nav');
+  addEventListener('scroll', () => nav.classList.toggle('sc', scrollY > 10), { passive: true });
+}
+</script>
+</body></html>
