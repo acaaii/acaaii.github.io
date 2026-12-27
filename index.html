@@ -49,6 +49,7 @@ nav .links a:hover{color:var(--ink)}
 @keyframes shine{to{background-position:0 0}}
 .scrolly{position:absolute;left:50%;bottom:26px;translate:-50% 0;z-index:1;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
 .scrolly span{width:1px;height:38px;background:linear-gradient(var(--ink),transparent);transform-origin:top;animation:drop 1.8s ease-in-out infinite}
+@media(max-height:1000px){.scrolly{display:none}}
 @keyframes drop{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
 @media (prefers-reduced-motion:reduce){.hin,.hl .ln>span,.hero #wave,.hero .hs{opacity:1!important;transform:none!important}.hl em{color:inherit;background:none}}
 @keyframes drift{from{translate:-3% 0}to{translate:3% -4%}}
@@ -72,8 +73,8 @@ nav .links a:hover{color:var(--ink)}
   <div class="scrolly hin" style="--i:6"><span></span>Scroll</div>
   <div class="wrap">
     <div class="eb hin" style="--i:0">AI Engineer Portfolio · 2026</div>
-    <h1 class="hl"><span class="ln"><span style="--i:1">숫자를 <em>먼저</em> 의심하고,</span></span><span class="ln"><span style="--i:2">끝까지 <em>돌아가게</em> 만듭니다</span></span></h1>
-    <p class="lead rv" style="--d:900ms">데이터 정리부터 평가, 모델 서빙까지 직접 만들어 온 신입 AI 엔지니어 장한빈입니다. 좋은 점수일수록 원인부터 확인하고, 주어진 제약 안에서 실제로 돌아가는 시스템을 만듭니다.</p>
+    <h1 class="hl"><span class="ln"><span style="--i:1">안녕하세요,</span></span><span class="ln"><span style="--i:2"><em>AI 엔지니어</em> 장한빈입니다</span></span></h1>
+    <p class="lead rv" style="--d:900ms">모델 서빙, RAG, 자연어 처리 프로젝트를 했습니다. 데이터 정리부터 평가, 배포까지 맡았고, 평가 결과가 이상하면 원인을 찾아 고쳤습니다.</p>
     <div class="cta rv" style="--d:1050ms"><a class="btn f" href="#projects">프로젝트 보기 <svg aria-hidden="true"
  
   xmlns="http://www.w3.org/2000/svg"
@@ -90,9 +91,9 @@ nav .links a:hover{color:var(--ink)}
   <path d="m12 5 7 7-7 7" />
 </svg></a><a class="btn" href="https://github.com/acaaii"><svg aria-hidden="true" width="18" height="18" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>GitHub</title><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> github.com/acaaii</a></div>
     <div class="hstats">
-      <div class="stat rv" style="--d:1200ms"><div class="n">$<span class="cnt" data-to="3">3</span><span style="font-size:.5em">/일</span></div><div class="l">GPU 1장·크레딧 $30 제약에서<br>지킨 하루 비용 상한</div></div>
-      <div class="stat rv" style="--d:1300ms"><div class="n"><span class="cnt" data-to="97">97</span>→<span class="cnt" data-to="61">61</span>%</div><div class="l">RAG 점수 뒤에서 찾아낸<br>실제 검색 성능</div></div>
-      <div class="stat rv" style="--d:1400ms"><div class="n"><span class="cnt" data-to="100">100</span>→<span class="cnt" data-to="6">6</span>%</div><div class="l">수상작 재검증으로 줄인<br>정상 댓글 오차단</div></div>
+      <div class="stat rv" style="--d:1200ms"><div class="n">$<span class="cnt" data-to="3">3</span><span style="font-size:.5em">/일</span></div><div class="l">GPU 1장·크레딧 $30 조건에서<br>정한 하루 비용 상한</div></div>
+      <div class="stat rv" style="--d:1300ms"><div class="n"><span class="cnt" data-to="97">97</span><span style="color:var(--mut);font-size:.6em"> vs </span><span class="cnt" data-to="61">61</span>%</div><div class="l">RAG 문서 단위 vs<br>조각 단위 recall@5</div></div>
+      <div class="stat rv" style="--d:1400ms"><div class="n"><span class="cnt" data-to="100">100</span>→<span class="cnt" data-to="6">6</span>%</div><div class="l">클린봇 재학습 후<br>정상 댓글 오차단</div></div>
       <div class="stat rv" style="--d:1500ms"><div class="n">NIA</div><div class="l">ASK 2025 학부생<br>논문경진대회 원장상</div></div>
     </div>
   </div>
@@ -128,7 +129,7 @@ nav .links a:hover{color:var(--ink)}
 >
   <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
   <circle cx="12" cy="12" r="3" />
-</svg><h3>숫자를 의심하기</h3><p>좋은 점수가 나오면 평가 방식부터 확인합니다. RAG에서 97%라는 점수 뒤의 61%를, 수상작 클린봇에서 F1 0.855 뒤의 정상 댓글 100% 오차단을 찾아냈습니다.</p></div>
+</svg><h3>평가 방식 점검</h3><p>좋은 점수가 나오면 평가 방식부터 확인합니다. RAG에서는 문서 단위 97%와 조각 단위 61%의 차이를, 클린봇에서는 학습 점수와 실제 오차단의 차이를 찾았습니다.</p></div>
       <div class="v rv" style="--d:120ms"><svg aria-hidden="true"
  
   xmlns="http://www.w3.org/2000/svg"
@@ -143,7 +144,7 @@ nav .links a:hover{color:var(--ink)}
 >
   <path d="m12 14 4-4" />
   <path d="M3.34 19a10 10 0 1 1 17.32 0" />
-</svg><h3>제약 안에서 돌아가게</h3><p>GPU 1장, 크레딧 30달러, 120초 제한 같은 현실의 조건을 기준으로 설계하고, 비용과 대기 시간을 숫자로 관리합니다.</p></div>
+</svg><h3>비용·시간 관리</h3><p>GPU 1장, 크레딧 30달러, 120초 제한 같은 현실의 조건을 기준으로 설계하고, 비용과 대기 시간을 숫자로 관리합니다.</p></div>
       <div class="v rv" style="--d:240ms"><svg aria-hidden="true"
  
   xmlns="http://www.w3.org/2000/svg"
@@ -160,7 +161,7 @@ nav .links a:hover{color:var(--ink)}
   <path d="M16 3.128a4 4 0 0 1 0 7.744" />
   <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
   <circle cx="9" cy="7" r="4" />
-</svg><h3>팀이 기다리지 않게</h3><p>작업과 판단 근거를 매일 기록해 공유하고, 가짜 생성기 같은 도구로 팀원이 저를 기다리지 않고 일할 수 있게 만듭니다.</p></div>
+</svg><h3>팀 작업 지원</h3><p>작업과 판단 근거를 매일 기록해 공유하고, 가짜 생성기 같은 도구로 팀원이 저를 기다리지 않고 일할 수 있게 만듭니다.</p></div>
     </div>
   </div>
 </section>
@@ -181,7 +182,7 @@ nav .links a:hover{color:var(--ink)}
 </style>
 <section class="idx" id="projects"><div class="wrap">
   <div class="eb rv">Projects</div>
-  <h2 class="rv" style="--d:100ms">세 개의 프로젝트, 하나의 원칙.</h2>
+  <h2 class="rv" style="--d:100ms">주요 프로젝트 3개</h2>
   <a class="prow rv" href="#just-make-it" style="--d:0ms"><span class="no">01</span><span class="pn">Just-Make-It</span><span class="pt">사장님이 문구 몇 줄만 쓰면, AI가 가게 광고 이미지를 만들어 주는 서비스</span><span class="pk">$3/일 <small>하루 OpenAI 비용 상한</small></span><span class="go"><svg aria-hidden="true"
  
   xmlns="http://www.w3.org/2000/svg"
@@ -415,7 +416,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
   <path d="M9 18h6" />
   <path d="M10 22h4" />
-</svg>처음 보는 분을 위한 용어</h3><ul><li><b>서빙</b>학습된 AI 모델을 사람들이 웹이나 앱에서 바로 쓸 수 있게 연결해 주는 일</li><li><b>작업 큐</b>요청을 줄 세워 한 번에 하나씩 처리하는 대기열</li><li><b>대체 모델</b>기본 모델이 오래 걸리면 대신 응답하는 예비 모델</li></ul></aside>
+</svg>용어 설명</h3><ul><li><b>서빙</b>학습된 AI 모델을 사람들이 웹이나 앱에서 바로 쓸 수 있게 연결해 주는 일</li><li><b>작업 큐</b>요청을 줄 세워 한 번에 하나씩 처리하는 대기열</li><li><b>대체 모델</b>기본 모델이 오래 걸리면 대신 응답하는 예비 모델</li></ul></aside>
     </div>
     
     <h3 class="sh rv"><svg aria-hidden="true"
@@ -433,7 +434,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" />
   <circle cx="18" cy="19" r="3" />
   <circle cx="6" cy="5" r="3" />
-</svg>요청 한 건이 지나가는 길</h3>
+</svg>요청 처리 흐름</h3>
     <div class="flow"><div class="node rv" style="--d:0ms"><svg aria-hidden="true"
  
   xmlns="http://www.w3.org/2000/svg"
@@ -589,7 +590,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   stroke-linejoin="round"
 >
   <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
-</svg>부딪힌 문제와 해결</h3>
+</svg>문제와 해결</h3>
     <div class="pgrid"><article class="pc rv" style="--d:0ms">
           <div class="pci"><svg aria-hidden="true"
  
@@ -608,7 +609,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="m6.134 14.768.866-.5 2 3.464" />
   <circle cx="16" cy="8" r="6" />
 </svg></div>
-          <h4>적은 자원으로 여러 사람을 받아야 했습니다</h4>
+          <h4>GPU 1장으로 동시 요청 처리</h4>
           <dl><dt>문제</dt><dd>GPU 1장과 크레딧 30달러로 여러 사용자의 이미지 생성 요청을 처리해야 했습니다.</dd><dt>해결</dt><dd>요청을 줄 세우는 작업 큐를 만들고, 30초 넘게 기다리면 대체 모델로 넘겼습니다. 유료 호출이 늘지 않도록 하루 비용 상한과 사용자별 한도를 함께 두었습니다.</dd><dt>결과</dt><dd class="res">하루 OpenAI 비용 $3 이내</dd></dl>
         </article><article class="pc rv" style="--d:120ms">
           <div class="pci"><svg aria-hidden="true"
@@ -627,7 +628,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <line x1="12" x2="15" y1="14" y2="11" />
   <circle cx="12" cy="14" r="8" />
 </svg></div>
-          <h4>이미 포기한 요청도 끝까지 돌고 있었습니다</h4>
+          <h4>시간 초과된 요청이 계속 실행됨</h4>
           <dl><dt>문제</dt><dd>화면은 120초가 지나면 연결을 끊는데, 서버는 그 요청을 계속 처리하며 GPU와 비용을 쓰고 있었습니다.</dd><dt>해결</dt><dd>요청마다 마감 시각을 정해 모델을 부르기 직전까지 전달하고, 시간이 다 된 요청은 실행하지 않게 했습니다.</dd><dt>결과</dt><dd class="res">포기된 요청의 낭비 중단</dd></dl>
         </article><article class="pc rv" style="--d:0ms">
           <div class="pci"><svg aria-hidden="true"
@@ -654,7 +655,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="m8 2 1.88 1.88" />
   <path d="M9 7.13V6a3 3 0 1 1 6 0v1.13" />
 </svg></div>
-          <h4>배포하자 무료 요청이 조용히 유료로 새고 있었습니다</h4>
+          <h4>배포 후 무료 요청이 유료로 처리됨</h4>
           <dl><dt>문제</dt><dd>서버에 라이브러리 하나가 빠져 로컬 모델이 실행되지 않았고, 오류 없이 모든 요청이 유료 모델로 넘어가고 있었습니다.</dd><dt>해결</dt><dd>원인을 찾아 고치고, 대체 모델로 넘어갈 때마다 기록이 남도록 바꿨습니다.</dd><dt>결과</dt><dd class="res">기본 생성 비용 0원</dd></dl>
         </article><article class="pc rv" style="--d:120ms">
           <div class="pci"><svg aria-hidden="true"
@@ -673,7 +674,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="M6.453 15h11.094" />
   <path d="M8.5 2h7" />
 </svg></div>
-          <h4>모델이 없으면 팀원이 테스트를 못 했습니다</h4>
+          <h4>모델 없이 테스트할 환경 부족</h4>
           <dl><dt>문제</dt><dd>GPU나 API 키가 없는 팀원은 서버 기능을 확인할 수 없어 서로 기다려야 했습니다.</dd><dt>해결</dt><dd>실제 모델 대신 정해진 결과를 돌려주는 가짜 생성기를 만들고, 그 위에 테스트를 쌓았습니다.</dd><dt>결과</dt><dd class="res">테스트 약 215개 · 누구나 로컬 검증</dd></dl>
         </article></div>
     <h3 class="sh rv"><svg aria-hidden="true"
@@ -823,7 +824,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
   <path d="M9 18h6" />
   <path d="M10 22h4" />
-</svg>처음 보는 분을 위한 용어</h3><ul><li><b>RAG</b>질문과 관련된 문서를 먼저 찾아서 AI에게 함께 주고, 그 근거로 답하게 하는 방식</li><li><b>recall@5</b>찾아 온 상위 5개 안에 정답이 들어 있는 비율</li><li><b>청킹</b>긴 문서를 검색하기 좋은 크기의 조각으로 나누는 일</li></ul></aside>
+</svg>용어 설명</h3><ul><li><b>RAG</b>질문과 관련된 문서를 먼저 찾아서 AI에게 함께 주고, 그 근거로 답하게 하는 방식</li><li><b>recall@5</b>찾아 온 상위 5개 안에 정답이 들어 있는 비율</li><li><b>청킹</b>긴 문서를 검색하기 좋은 크기의 조각으로 나누는 일</li></ul></aside>
     </div>
     
     <h3 class="sh rv"><svg aria-hidden="true"
@@ -841,7 +842,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" />
   <circle cx="18" cy="19" r="3" />
   <circle cx="6" cy="5" r="3" />
-</svg>질문 하나가 답이 되기까지</h3>
+</svg>검색·답변 흐름</h3>
     <div class="flow"><div class="node rv" style="--d:0ms"><svg aria-hidden="true"
  
   xmlns="http://www.w3.org/2000/svg"
@@ -988,8 +989,8 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="M8 3H3v5" />
   <path d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3" />
   <path d="m15 9 6-6" />
-</svg>핵심 개선 — Parent-Child 청킹</h3>
-    <div class="spg"><div class="rv"><p class="spl">작게 찾고, 넓게 읽게 했습니다.</p><div class="pcd rv">
+</svg>Parent-Child 청킹 적용</h3>
+    <div class="spg"><div class="rv"><p class="spl">검색 단위와 답변 단위를 나눴습니다.</p><div class="pcd rv">
       <div class="pcl"><span class="tag"><svg aria-hidden="true"
  
   xmlns="http://www.w3.org/2000/svg"
@@ -1052,7 +1053,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   stroke-linejoin="round"
 >
   <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
-</svg>부딪힌 문제와 해결</h3>
+</svg>문제와 해결</h3>
     <div class="pgrid"><article class="pc rv" style="--d:0ms">
           <div class="pci"><svg aria-hidden="true"
  
@@ -1069,7 +1070,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
   <circle cx="12" cy="12" r="3" />
 </svg></div>
-          <h4>97%라는 점수가 사실이 아니었습니다</h4>
+          <h4>문서 단위 점수와 실제 성능의 차이</h4>
           <dl><dt>문제</dt><dd>문서 단위로 보면 정답 문서를 97% 찾았지만, 실제로 답이 들어 있는 조각을 찾는 비율은 61%였습니다.</dd><dt>해결</dt><dd>조각 단위 지표를 새로 추가하고 순위를 추적해, 표지·개요 조각이 상위를 차지하는 원인을 찾았습니다.</dd><dt>결과</dt><dd class="res">실제로 필요한 조각 기준으로 성능 판단</dd></dl>
         </article><article class="pc rv" style="--d:120ms">
           <div class="pci"><svg aria-hidden="true"
@@ -1090,7 +1091,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="m5 8 3 8a5 5 0 0 1-6 0zV7" />
   <path d="M7 21h10" />
 </svg></div>
-          <h4>채점 기준부터 틀려 있었습니다</h4>
+          <h4>채점 코드와 정답셋 오류</h4>
           <dl><dt>문제</dt><dd>채점 코드와 정답셋에 오류가 있어 어떤 실험을 해도 결론을 믿을 수 없었습니다.</dd><dt>해결</dt><dd>금액 쉼표·날짜 표기 같은 채점 오류 5종과 정답셋 오류를 먼저 고쳤습니다.</dd><dt>결과</dt><dd class="res">비교 실험의 기준 확보</dd></dl>
         </article><article class="pc rv" style="--d:0ms">
           <div class="pci"><svg aria-hidden="true"
@@ -1111,7 +1112,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="M16 13H8" />
   <path d="M16 17H8" />
 </svg></div>
-          <h4>문서를 읽는 단계부터 깨져 있었습니다</h4>
+          <h4>HWP·PDF 전처리 오류</h4>
           <dl><dt>문제</dt><dd>HWP 표가 빈칸으로 추출되고, 실행할 때마다 결과가 달라졌으며, PDF는 표와 본문이 중복됐습니다.</dd><dt>해결</dt><dd>표 추출 오류와 결과가 흔들리는 문제를 해결하고, PDF 표 834개를 전수 검사해 중복을 정리했습니다.</dd><dt>결과</dt><dd class="res">같은 입력에 늘 같은 결과</dd></dl>
         </article><article class="pc rv" style="--d:120ms">
           <div class="pci"><svg aria-hidden="true"
@@ -1130,7 +1131,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <circle cx="12" cy="12" r="6" />
   <circle cx="12" cy="12" r="2" />
 </svg></div>
-          <h4>좋다는 기법이 많아 고르기 어려웠습니다</h4>
+          <h4>검색 기법 선택 기준 부족</h4>
           <dl><dt>문제</dt><dd>임베딩·검색·청킹·리랭커 후보가 많아 무엇을 써야 할지 근거가 필요했습니다.</dd><dt>해결</dt><dd>조합마다 같은 조건으로 측정해, 효과가 있는 것만 채택하고 리랭커 2종과 유료 임베딩은 기각했습니다.</dd><dt>결과</dt><dd class="res">팀 기준선 대비 recall@5 +0.135</dd></dl>
         </article></div>
     <h3 class="sh rv"><svg aria-hidden="true"
@@ -1280,7 +1281,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
   <path d="M9 18h6" />
   <path d="M10 22h4" />
-</svg>처음 보는 분을 위한 용어</h3><ul><li><b>오차단</b>혐오가 아닌 정상 댓글을 잘못 가린 비율. 낮을수록 좋습니다</li><li><b>AUROC</b>모델이 혐오와 정상을 얼마나 잘 구분하는지 0.5~1로 나타낸 지표</li><li><b>운영 임계치</b>실제 서비스에서 “이 점수부터 가린다”고 정한 기준점</li><li><b>신뢰구간</b>평가 데이터가 바뀌어도 성능이 이 범위 안에 있을 거라고 보는 구간</li></ul></aside>
+</svg>용어 설명</h3><ul><li><b>오차단</b>혐오가 아닌 정상 댓글을 잘못 가린 비율. 낮을수록 좋습니다</li><li><b>AUROC</b>모델이 혐오와 정상을 얼마나 잘 구분하는지 0.5~1로 나타낸 지표</li><li><b>운영 임계치</b>실제 서비스에서 “이 점수부터 가린다”고 정한 기준점</li><li><b>신뢰구간</b>평가 데이터가 바뀌어도 성능이 이 범위 안에 있을 거라고 보는 구간</li></ul></aside>
     </div>
     <h3 class="sh rv"><svg aria-hidden="true"
  
@@ -1297,7 +1298,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="M15 6a9 9 0 0 0-9 9V3" />
   <circle cx="18" cy="6" r="3" />
   <circle cx="6" cy="18" r="3" />
-</svg>1.0에서 2.0까지</h3><ol class="tl"><li class="rv" style="--d:0ms"><span class="td">2025</span><b>1.0 캡스톤 개발</b><span>시선·표정으로 민감도를 재고, 혐오표현 모델로 걸러 내는 프로토타입</span></li><li class="rv" style="--d:120ms"><span class="td">2025</span><b>ASK 2025 NIA 원장상</b><span>한국정보처리학회 학부생 논문경진대회</span></li><li class="rv" style="--d:240ms"><span class="td">2026.10</span><b>2.0 재검증·재학습</b><span>학습에 안 쓴 실제 댓글로 다시 평가하고 원인을 찾아 재학습</span></li><li class="rv" style="--d:360ms"><span class="td">진행 중</span><b>개인화 실측</b><span>사용자 응답을 모아 개인화 방식별 효과를 숫자로 비교</span></li></ol>
+</svg>진행 과정</h3><ol class="tl"><li class="rv" style="--d:0ms"><span class="td">2025</span><b>1.0 캡스톤 개발</b><span>시선·표정으로 민감도를 재고, 혐오표현 모델로 걸러 내는 프로토타입</span></li><li class="rv" style="--d:120ms"><span class="td">2025</span><b>ASK 2025 NIA 원장상</b><span>한국정보처리학회 학부생 논문경진대회</span></li><li class="rv" style="--d:240ms"><span class="td">2026.10</span><b>2.0 재검증·재학습</b><span>학습에 안 쓴 실제 댓글로 다시 평가하고 원인을 찾아 재학습</span></li><li class="rv" style="--d:360ms"><span class="td">진행 중</span><b>개인화 실측</b><span>사용자 응답을 모아 개인화 방식별 효과를 숫자로 비교</span></li></ol>
     <h3 class="sh rv"><svg aria-hidden="true"
  
   xmlns="http://www.w3.org/2000/svg"
@@ -1313,7 +1314,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" />
   <circle cx="18" cy="19" r="3" />
   <circle cx="6" cy="5" r="3" />
-</svg>2.0에서 댓글이 걸러지기까지</h3>
+</svg>2.0 필터링 흐름</h3>
     <div class="flow"><div class="node rv" style="--d:0ms"><svg aria-hidden="true"
  
   xmlns="http://www.w3.org/2000/svg"
@@ -1454,7 +1455,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   stroke-linejoin="round"
 >
   <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
-</svg>부딪힌 문제와 해결</h3>
+</svg>문제와 해결</h3>
     <div class="pgrid"><article class="pc rv" style="--d:0ms">
           <div class="pci"><svg aria-hidden="true"
  
@@ -1472,7 +1473,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="M9 18h6" />
   <path d="M10 22h4" />
 </svg></div>
-          <h4>키워드 필터는 사람을 보지 못했습니다</h4>
+          <h4>키워드 기반 필터의 한계</h4>
           <dl><dt>문제</dt><dd>같은 표현도 사람마다 불쾌한 정도가 다른데, 기존 필터는 단어 목록만 봤습니다.</dd><dt>해결</dt><dd>혐오표현의 종류와 심각도를 함께 분류하고, 개인 민감도에 따라 걸러지는 단계가 달라지는 구조를 설계했습니다.</dd><dt>결과</dt><dd class="res">ASK 2025 NIA 원장상 (1.0)</dd></dl>
         </article><article class="pc rv" style="--d:120ms">
           <div class="pci"><svg aria-hidden="true"
@@ -1490,7 +1491,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
   <circle cx="12" cy="12" r="3" />
 </svg></div>
-          <h4>학습 점수는 0.855, 실제 정상 댓글은 100% 가렸습니다</h4>
+          <h4>실제 댓글에서 정상 댓글 100% 오차단</h4>
           <dl><dt>문제</dt><dd>학습 데이터에서는 F1 0.855였지만, 학습에 쓰지 않은 뉴스 댓글로 다시 평가하자 “형 화이팅” 같은 정상 댓글 160개를 전부 가렸습니다.</dd><dt>해결</dt><dd>학습 데이터를 전수 조사해, 정상 문장이 0건이라 모델이 “혐오가 아님”을 배운 적이 없다는 원인을 찾았습니다.</dd><dt>결과</dt><dd class="res">임계치 조정으로는 못 고치는 문제로 규명</dd></dl>
         </article><article class="pc rv" style="--d:0ms">
           <div class="pci"><svg aria-hidden="true"
@@ -1510,7 +1511,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
   <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
 </svg></div>
-          <h4>정상 데이터를 넣자, 이번엔 길이로 판단했습니다</h4>
+          <h4>재학습 후 글 길이에 의존</h4>
           <dl><dt>문제</dt><dd>정상 댓글을 추가하자 오차단은 줄었지만 혐오는 긴 글, 정상은 짧은 글에서 온 탓에 짧은 혐오 댓글을 16%만 막았고, 카테고리 11개 중 8개가 작동하지 않았습니다.</dd><dt>해결</dt><dd>가릴지 말지를 판단하는 헤드를 따로 두고, 짧은 혐오 댓글 데이터와 드문 카테고리 가중치를 보강해 재학습했습니다.</dd><dt>결과</dt><dd class="res">짧은 혐오 차단 16% → 54% · 10개 카테고리 F1 0.41 이상</dd></dl>
         </article><article class="pc rv" style="--d:120ms">
           <div class="pci"><svg aria-hidden="true"
@@ -1531,7 +1532,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="m5 8 3 8a5 5 0 0 1-6 0zV7" />
   <path d="M7 21h10" />
 </svg></div>
-          <h4>시험 문제로 기준을 고르지 않았습니다</h4>
+          <h4>평가 데이터 분리</h4>
           <dl><dt>문제</dt><dd>평가 데이터를 보고 기준점을 고르면 점수가 실제보다 좋게 나옵니다.</dd><dt>해결</dt><dd>최종 시험용 뉴스 댓글은 학습·기준점·모델 선택에 일절 쓰지 않고, 기준점은 별도 데이터에서 오차단 5% 지점으로 정했습니다. 1,000번 재표본으로 신뢰구간도 냈습니다.</dd><dt>결과</dt><dd class="res">공개 모델과 통계적으로 동급</dd></dl>
         </article><article class="pc rv" style="--d:0ms">
           <div class="pci"><svg aria-hidden="true"
@@ -1550,7 +1551,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <line x1="12" x2="15" y1="14" y2="11" />
   <circle cx="12" cy="14" r="8" />
 </svg></div>
-          <h4>학습을 오래 할수록 좋아지지 않았습니다</h4>
+          <h4>에폭에 따른 성능 저하</h4>
           <dl><dt>문제</dt><dd>학습이 길어질수록 카테고리 분류는 좋아졌지만, 가릴지 판단하는 헤드는 지나치게 확신하며 오히려 나빠졌습니다.</dd><dt>해결</dt><dd>미리 정한 기준(별도 데이터에서 오차단 5%일 때 차단율)으로 에폭을 골랐습니다.</dd><dt>결과</dt><dd class="res">2에폭 선택 · 차단율 0.463 (3에폭 0.271)</dd></dl>
         </article><article class="pc rv" style="--d:120ms">
           <div class="pci"><svg aria-hidden="true"
@@ -1570,7 +1571,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
   <circle cx="9" cy="7" r="4" />
 </svg></div>
-          <h4>‘개인 맞춤’이 측정된 적이 없었습니다</h4>
+          <h4>개인화 효과 미측정</h4>
           <dl><dt>문제</dt><dd>1.0의 민감도 보정 코드는 임계치를 무작위로 저장하는 시뮬레이션이었습니다. 웹캠 방식은 사용자 거부감도 컸습니다.</dd><dt>해결</dt><dd>웹캠 대신 사용자의 직접 응답을 쓰기로 하고, 학습에 안 쓴 댓글 210문항(일관성 확인용 반복 10문항 포함)으로 개인 라벨 수집 페이지를 만들었습니다.</dd><dt>결과</dt><dd class="res">응답 수집 중 → 개인화 방식별 사용자 F1 비교 예정</dd></dl>
         </article></div>
     <h3 class="sh rv"><svg aria-hidden="true"
@@ -1626,7 +1627,7 @@ h3{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;margi
   <div class="streaks"><i></i><i></i><i></i></div>
   <div class="wrap" style="position:relative;z-index:1">
     <div class="eb rv">Contact</div>
-    <h2 class="rv" style="--d:100ms">함께 끝까지<br>돌아가게 만들겠습니다.</h2>
+    <h2 class="rv" style="--d:100ms">연락처</h2>
     <div class="cgrid">
       <div class="rv"><span><svg aria-hidden="true" width="18" height="18" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>GitHub</title><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> GitHub</span><b><a href="https://github.com/acaaii">github.com/acaaii</a></b></div>
       <div class="rv" style="--d:100ms"><span><svg aria-hidden="true"
